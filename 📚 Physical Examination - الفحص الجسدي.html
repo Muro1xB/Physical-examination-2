@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physical Examination - الفحص الجسدي | Mohamed Salah</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+/* CSS Variables - نظام الألوان الكامل */
+:root {
+--font-ar: 'Cairo', sans-serif;
+--font-en: 'Roboto', sans-serif;
+--primary: #6366F1;
+--primary-dark: #4F46E5;
+--primary-light: #818CF8;
+--primary-lighter: #A5B4FC;
+--secondary: #10B981;
+--secondary-dark: #059669;
+--secondary-light: #34D399;
+--secondary-lighter: #6EE7B7;
+--accent: #F59E0B;
+--accent-dark: #D97706;
+--accent-light: #FBBF24;
+--accent-lighter: #FCD34D;
+--gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+--gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+--gradient-accent: linear-gradient(135deg, #FFD700 0%, #FFA500 50%, #FF6B6B 100%);
+--gradient-success: linear-gradient(135deg, #10B981 0%, #059669 100%);
+--gradient-danger: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
+--gradient-info: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%);
+--gradient-warning: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+--bg: #FFFFFF;
+--bg-secondary: #F8FAFC;
+--bg-tertiary: #F1F5F9;
+--bg-card: #FFFFFF;
+--bg-hover: #F9FAFB;
+--text: #0F172A;
+--text-secondary: #334155;
+--text-light: #475569;
+--text-lighter: #64748B;
+--text-muted: #94A3B8;
+--border: #E2E8F0;
+--border-light: #F1F5F9;
+--border-dark: #CBD5E1;
+--shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+--shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+--shadow-md: 0 6px 10px -1px rgba(0, 0, 0, 0.1), 0 4px 6px -1px rgba(0, 0, 0, 0.06);
+--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+--shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+--shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+--text-xs: 0.75rem;
+--text-sm: 0.875rem;
+--text-base: 1rem;
+--text-lg: 1.125rem;
+--text-xl: 1.25rem;
+--text-2xl: 1.5rem;
+--text-3xl: 1.875rem;
+--text-4xl: 2.25rem;
+--text-5xl: 3rem;
+--text-6xl: 3.75rem;
+--spacing-xs: 0.25rem;
+--spacing-sm: 0.5rem;
+--spacing-md: 1rem;
+--spacing-lg: 1.5rem;
+--spacing-xl: 2rem;
+--spacing-2xl: 3rem;
+--spacing-3xl: 4rem;
+--radius-sm: 0.375rem;
+--radius-md: 0.5rem;
+--radius-lg: 0.75rem;
+--radius-xl: 1rem;
+--radius-2xl: 1.5rem;
+--radius-full: 9999px;
+--transition-fast: 150ms;
+--transition-base: 300ms;
+--transition-slow: 500ms;
+--transition-all: all 0.3s ease;
+}
+body.dark-mode {
+--bg: #0F172A;
+--bg-secondary: #1E293B;
+--bg-tertiary: #334155;
+--bg-card: #1E293B;
+--bg-hover: #334155;
+--text: #F1F5F9;
+--text-secondary: #E2E8F0;
+--text-light: #CBD5E1;
+--text-lighter: #94A3B8;
+--text-muted: #64748B;
+--border: #334155;
+--border-light: #475569;
+--border-dark: #1E293B;
+--shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+--shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+--shadow-md: 0 6px 10px -1px rgba(0, 0, 0, 0.5), 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.7), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+--shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+--shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.3);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+*::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+body { font-family: var(--font-en); font-weight: 600; font-size: var(--text-lg); line-height: 2; color: var(--text); background: var(--bg); transition: background-color var(--transition-base) ease, color var(--transition-base) ease; overflow-x: hidden; min-height: 100vh; }
+h1, h2, h3, h4, h5, h6 { font-weight: 800; line-height: 1.4; margin-bottom: var(--spacing-md); word-wrap: break-word; overflow-wrap: break-word; hyphens: auto; color: var(--text); }
+h1 { font-size: var(--text-5xl); color: var(--primary); margin-bottom: var(--spacing-2xl); text-align: center; }
+h2 { font-size: var(--text-4xl); color: var(--secondary); margin-bottom: var(--spacing-xl); }
+h3 { font-size: var(--text-3xl); color: var(--accent); margin-bottom: var(--spacing-lg); }
+h4 { font-size: var(--text-2xl); color: var(--text-secondary); margin-bottom: var(--spacing-md); }
+h5 { font-size: var(--text-xl); margin-bottom: var(--spacing-sm); }
+h6 { font-size: var(--text-lg); margin-bottom: var(--spacing-sm); }
+p { margin-bottom: var(--spacing-md); word-wrap: break-word; overflow-wrap: break-word; line-height: 2; }
+strong { font-weight: 900; color: var(--text); }
+em { font-style: italic; color: var(--text-secondary); }
+a { color: var(--primary); text-decoration: none; transition: var(--transition-all); }
+a:hover { color: var(--primary-dark); text-decoration: underline; }
+a:focus { outline: 2px solid var(--primary); outline-offset: 2px; }
+ul, ol { margin: var(--spacing-md) 0; padding-left: var(--spacing-xl); line-height: 2; }
+li { margin-bottom: var(--spacing-sm); word-wrap: break-word; }
+button { font-family: var(--font-en); cursor: pointer; border: none; outline: none; transition: var(--transition-all); font-weight: 700; }
+button:hover { transform: translateY(-2px); }
+button:active { transform: translateY(0); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.page, .numbered-item, .dual-text-row, .english-side, .arabic-side, .flashcard-back, .explanation, .medical-example, .practical-example, .doctor-note, .professor-explanation, .sub-concept, .comparison-table-3col, .keyword-item, .trick-breakdown, .analysis-step, .tip-box, .question-card, .option-text, .number-card, .key-point, .glossary-item { word-wrap: break-word; overflow-wrap: break-word; hyphens: auto; overflow: auto; white-space: normal; }
+.highlight { padding: 0.3rem 0.6rem; border-radius: 1.2rem; font-weight: 800; transition: var(--transition-all); display: inline-block; line-height: 1.6; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); position: relative; }
+.highlight-1 { background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%); color: #92400E; border: 1px solid #F59E0B; }
+.highlight-2 { background: linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 100%); color: #1E40AF; border: 1px solid #3B82F6; }
+.highlight-3 { background: linear-gradient(135deg, #D1FAE5 0%, #A7F3D0 100%); color: #065F46; border: 1px solid #10B981; }
+.highlight-4 { background: linear-gradient(135deg, #FCE7F3 0%, #FBCFE8 100%); color: #9F1239; border: 1px solid #EC4899; }
+.highlight-5 { background: linear-gradient(135deg, #E0E7FF 0%, #C7D2FE 100%); color: #5B21B6; border: 1px solid #8B5CF6; }
+.highlight-blood { background: linear-gradient(135deg, #FEE2E2 0%, #FECACA 100%); color: #991B1B; border: 1px solid #EF4444; }
+.highlight-urine { background: linear-gradient(135deg, #FEF3C7 0%, #FDE68A 100%); color: #92400E; border: 1px solid #F59E0B; }
+.highlight-blue { background: linear-gradient(135deg, #DBEAFE 0%, #BFDBFE 100%); color: #1E40AF; border: 1px solid #3B82F6; }
+.highlight:hover { transform: scale(1.05); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); }
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--bg-secondary); }
+::-webkit-scrollbar-thumb { background: var(--border-dark); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+body.dark-mode ::-webkit-scrollbar-track { background: var(--bg-tertiary); }
+body.dark-mode ::-webkit-scrollbar-thumb { background: var(--border); }
+header { position: fixed; top: 0; left: 0; right: 0; width: 100%; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); box-shadow: var(--shadow-lg); z-index: 1000; transition: transform var(--transition-base) ease; border-bottom: 2px solid var(--border); }
+body.dark-mode header { background: rgba(30, 41, 59, 0.95); }
+header.hidden { transform: translateY(-100%); }
+.header-container { max-width: 1600px; margin: 0 auto; padding: var(--spacing-md) var(--spacing-xl); display: flex; justify-content: space-between; align-items: center; gap: var(--spacing-xl); flex-wrap: wrap; }
+.logo-section { display: flex; flex-direction: column; gap: 0.3rem; }
+.site-title { font-size: var(--text-xl); font-weight: 900; color: var(--text); font-family: var(--font-en); line-height: 1.3; }
+.developer-name { font-family: var(--font-en); font-size: var(--text-base); font-weight: 900; background: var(--gradient-accent); background-size: 200% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: gradientShift 3s ease infinite; filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.5)); }
+@keyframes gradientShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.main-nav { display: flex; gap: var(--spacing-sm); flex-wrap: wrap; align-items: center; }
+.main-nav a { padding: 0.75rem 1.5rem; font-size: var(--text-base); font-weight: 800; color: var(--text-secondary); text-decoration: none; border-radius: var(--radius-xl); transition: var(--transition-all); white-space: nowrap; position: relative; }
+.main-nav a:hover { background: var(--gradient-primary); color: white; transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.main-nav a.active { background: var(--gradient-primary); color: white; box-shadow: var(--shadow); }
+.theme-toggle { padding: 0.75rem 1.25rem; font-size: var(--text-2xl); border: none; background: var(--bg-card); border-radius: var(--radius-xl); cursor: pointer; transition: var(--transition-all); box-shadow: var(--shadow); }
+.theme-toggle:hover { transform: scale(1.1) rotate(20deg); box-shadow: var(--shadow-lg); }
+.dual-text-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: var(--spacing-xl); align-items: start; margin: var(--spacing-lg) 0; padding: var(--spacing-lg); background: var(--bg-card); border-radius: var(--radius-2xl); box-shadow: var(--shadow); overflow: auto; }
+.english-side { font-family: var(--font-en); font-size: var(--text-xl); font-weight: 700; color: var(--text); text-align: left; direction: ltr; padding: var(--spacing-md); background: var(--bg-secondary); border-radius: var(--radius-lg); border-left: 4px solid var(--primary); grid-column: 1; word-wrap: break-word; overflow-wrap: break-word; line-height: 1.8; }
+.arrow-separator { font-size: var(--text-4xl); color: var(--accent); display: flex; align-items: center; justify-content: center; grid-column: 2; align-self: center; }
+.arrow-separator::before { content: '→'; }
+.arabic-side { font-family: var(--font-ar); font-size: var(--text-xl); font-weight: 700; color: var(--text); text-align: right; direction: rtl; padding: var(--spacing-md); background: var(--bg-secondary); border-radius: var(--radius-lg); border-right: 4px solid var(--secondary); grid-column: 3; word-wrap: break-word; overflow-wrap: break-word; line-height: 2; }
+.page { display: none; padding: 120px var(--spacing-md) var(--spacing-3xl); max-width: 1400px; margin: 0 auto; min-height: 100vh; }
+.page.active-page { display: block; animation: fadeInPage 0.5s ease; }
+@keyframes fadeInPage { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.page h1 { text-align: center; margin-bottom: var(--spacing-3xl); padding-bottom: var(--spacing-md); border-bottom: 4px solid var(--primary); background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.numbered-section { counter-reset: section-counter; }
+.numbered-item { position: relative; margin: var(--spacing-3xl) 0; padding: var(--spacing-2xl); background: var(--bg-card); border-radius: var(--radius-2xl); box-shadow: var(--shadow-xl); border-left: 5px solid var(--primary); counter-increment: section-counter; overflow: auto; }
+.numbered-item > h2 { font-size: var(--text-4xl); margin-bottom: var(--spacing-xl); color: var(--primary); padding-bottom: var(--spacing-md); border-bottom: 3px solid var(--border); }
+.flashcard-section { max-width: 900px; margin: var(--spacing-3xl) auto; padding: var(--spacing-xl); }
+.flashcard { width: 100%; max-width: 800px; min-height: 320px; height: auto; margin: 0 auto var(--spacing-xl); perspective: 1000px; cursor: pointer; display: flex; align-items: stretch; }
+.flashcard-inner { position: relative; width: 100%; min-height: 320px; transition: transform 0.6s; transform-style: preserve-3d; }
+.flashcard.flipped .flashcard-inner { transform: rotateY(180deg); }
+.flashcard-front, .flashcard-back { position: absolute; width: 100%; min-height: 320px; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: var(--radius-2xl); box-shadow: var(--shadow-xl); display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; padding: var(--spacing-3xl); overflow: auto; white-space: normal; }
+.flashcard-front { background: var(--gradient-primary); }
+.flashcard-front h2 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; text-align: center; color: white; word-break: break-word; }
+.flashcard-back { background: var(--bg-card); border: 3px solid var(--primary); transform: rotateY(180deg); padding: var(--spacing-xl); }
+.flashcard-back h2 { font-size: var(--text-4xl); color: var(--text); margin-bottom: var(--spacing-md); text-align: center; }
+.flashcard-back h3 { font-size: var(--text-3xl); color: var(--accent); margin-bottom: var(--spacing-xl); text-align: center; }
+.flashcard-back .dual-text-row { width: 100%; font-size: var(--text-base); margin-top: var(--spacing-md); }
+.flashcard-counter { text-align: center; font-size: var(--text-2xl); font-weight: 800; color: var(--text); margin-bottom: var(--spacing-xl); }
+.flashcard-controls { display: flex; justify-content: center; gap: var(--spacing-md); flex-wrap: wrap; }
+.btn-control { padding: var(--spacing-md) var(--spacing-xl); font-size: var(--text-lg); font-weight: 800; border: none; border-radius: var(--radius-xl); background: var(--gradient-secondary); color: white; cursor: pointer; transition: var(--transition-all); box-shadow: var(--shadow); white-space: nowrap; }
+.btn-control:hover { transform: translateY(-3px) scale(1.05); box-shadow: var(--shadow-lg); }
+.btn-control:active { transform: translateY(-1px) scale(1.02); }
+.concept-slide { max-width: 1400px; margin: var(--spacing-xl) auto; padding: var(--spacing-xl); }
+.sub-concept { margin: var(--spacing-3xl) 0; padding: var(--spacing-xl); background: var(--bg-secondary); border-radius: var(--radius-2xl); border: 2px solid var(--border); overflow: auto; }
+.sub-concept h3 { font-size: var(--text-3xl); color: var(--secondary); margin-bottom: var(--spacing-lg); padding-left: var(--spacing-md); border-left: 4px solid var(--secondary); }
+.sub-concept h4 { font-size: var(--text-2xl); color: var(--accent); margin: var(--spacing-xl) 0 var(--spacing-md); }
+.professor-explanation { margin: var(--spacing-xl) 0; padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1)); border-radius: var(--radius-2xl); border: 2px solid var(--primary); border-left: 6px solid var(--primary); overflow: auto; }
+.professor-explanation h4 { color: var(--primary); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: var(--spacing-sm); }
+.professor-explanation p { font-family: var(--font-en); font-size: var(--text-xl); line-height: 2.2; color: var(--text); word-wrap: break-word; text-align: left; direction: ltr; }
+.professor-explanation strong { color: var(--primary-dark); font-weight: 900; }
+.practical-example { margin: var(--spacing-xl) 0; padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1)); border-radius: var(--radius-2xl); border: 2px dashed var(--secondary); border-left: 6px solid var(--secondary); overflow: auto; }
+.practical-example h4 { color: var(--secondary); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: var(--spacing-sm); }
+.practical-example p { font-family: var(--font-en); font-size: var(--text-lg); line-height: 2.2; color: var(--text); word-wrap: break-word; text-align: left; direction: ltr; }
+.practical-example strong { color: var(--secondary-dark); font-weight: 900; }
+.doctor-note { margin: var(--spacing-xl) 0; padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(245, 158, 11, 0.15), rgba(217, 119, 6, 0.15)); border-radius: var(--radius-2xl); border: 3px solid var(--accent); box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); overflow: auto; }
+.doctor-note h4 { color: var(--accent); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: var(--spacing-sm); }
+.doctor-note p { font-family: var(--font-en); font-size: var(--text-xl); line-height: 2.2; color: var(--text); font-weight: 700; word-wrap: break-word; text-align: left; direction: ltr; }
+.doctor-note strong { color: var(--accent-dark); font-weight: 900; }
+.exam-question { margin: var(--spacing-xl) 0; padding: var(--spacing-xl); background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.1)); border-radius: var(--radius-2xl); border: 2px solid var(--danger); border-left: 6px solid var(--danger); overflow: auto; }
+.exam-question h4 { color: var(--danger); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); display: flex; align-items: center; gap: var(--spacing-sm); }
+.exam-question p { font-family: var(--font-en); font-size: var(--text-lg); line-height: 2.2; color: var(--text); word-wrap: break-word; text-align: left; direction: ltr; }
+.comparison-container { max-width: 1400px; margin: var(--spacing-xl) auto; padding: var(--spacing-xl); }
+.comparison-table-3col { display: grid; grid-template-columns: 1fr; gap: 0; margin: var(--spacing-xl) 0; border-radius: var(--radius-2xl); overflow: auto; box-shadow: var(--shadow-xl); }
+.comparison-header { display: grid; grid-template-columns: 1.2fr 1.5fr 1.5fr; gap: 2px; background: var(--gradient-primary); }
+.comparison-header > div { padding: var(--spacing-lg); text-align: center; font-weight: 900; font-size: var(--text-xl); color: white; word-wrap: break-word; }
+.comparison-row { display: grid; grid-template-columns: 1.2fr 1.5fr 1.5fr; gap: 2px; background: var(--border); }
+.comparison-row > div { padding: var(--spacing-lg); background: var(--bg-card); font-size: var(--text-lg); line-height: 1.8; word-wrap: break-word; }
+.col-aspect { background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(245, 158, 11, 0.1)); font-weight: 800; text-align: center; display: flex; align-items: center; justify-content: center; }
+.col-item1 { border-right: 4px solid var(--primary); text-align: left; direction: ltr; }
+.col-item2 { border-left: 4px solid var(--secondary); text-align: left; direction: ltr; }
+.numbers-container { max-width: 1200px; margin: var(--spacing-xl) auto; padding: var(--spacing-xl); }
+.number-slide { margin: var(--spacing-3xl) 0; padding: var(--spacing-2xl); background: var(--bg-card); border-radius: var(--radius-2xl); box-shadow: var(--shadow-xl); overflow: auto; display: flex; flex-direction: column; align-items: center; }
+.number-highlight { font-size: 8rem; font-weight: 900; background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: var(--spacing-lg); animation: numberPulse 2s ease-in-out infinite; }
+@keyframes numberPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+.number-title { font-size: var(--text-3xl); color: var(--primary); margin-bottom: var(--spacing-lg); text-align: center; }
+.number-description { font-size: var(--text-xl); color: var(--text); margin-bottom: var(--spacing-xl); text-align: center; max-width: 800px; }
+.number-explanation { width: 100%; margin-top: var(--spacing-xl); }
+.review-section { max-width: 1200px; margin: var(--spacing-xl) auto; padding: var(--spacing-xl); }
+.review-slide { margin: var(--spacing-3xl) 0; padding: var(--spacing-2xl); background: var(--bg-card); border-radius: var(--radius-2xl); box-shadow: var(--shadow-xl); overflow: auto; }
+.review-title { font-size: var(--text-3xl); color: var(--primary); margin-bottom: var(--spacing-lg); text-align: center; }
+.review-content { display: flex; flex-direction: column; gap: var(--spacing-xl); }
+.review-english { font-family: var(--font-en); font-size: var(--text-xl); line-height: 1.8; color: var(--text); padding: var(--spacing-lg); background: var(--bg-secondary); border-radius: var(--radius-xl); border-left: 4px solid var(--primary); }
+.review-arabic { font-family: var(--font-ar); font-size: var(--text-xl); line-height: 2; color: var(--text); padding: var(--spacing-lg); background: var(--bg-secondary); border-radius: var(--radius-xl); border-right: 4px solid var(--secondary); text-align: right; direction: rtl; }
+.review-explanation { margin-top: var(--spacing-lg); padding: var(--spacing-lg); background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1)); border-radius: var(--radius-xl); border: 2px solid var(--primary); }
+.review-explanation h4 { color: var(--primary); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); }
+.review-explanation p { font-size: var(--text-lg); line-height: 1.8; }
+.review-example { margin-top: var(--spacing-lg); padding: var(--spacing-lg); background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1)); border-radius: var(--radius-xl); border: 2px dashed var(--secondary); }
+.review-example h4 { color: var(--secondary); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); }
+.review-example p { font-size: var(--text-lg); line-height: 1.8; }
+.review-exam-question { margin-top: var(--spacing-lg); padding: var(--spacing-lg); background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.1)); border-radius: var(--radius-xl); border: 2px solid var(--danger); }
+.review-exam-question h4 { color: var(--danger); font-size: var(--text-2xl); margin-bottom: var(--spacing-md); }
+.review-exam-question p { font-size: var(--text-lg); line-height: 1.8; }
+.quiz-container, .tricks-container, .words-quiz-container { max-width: 1000px; margin: 0 auto; padding: var(--spacing-xl); text-align: center; font-size: var(--text-2xl); color: var(--text-muted); }
+footer { background: linear-gradient(135deg, #1E40AF 0%, #2563EB 50%, #10B981 100%); color: white; padding: var(--spacing-3xl) var(--spacing-xl); margin-top: var(--spacing-3xl); border-top: 5px solid var(--accent); position: relative; overflow: auto; }
+footer::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px); background-size: 50px 50px; animation: moveBackground 20s linear infinite; }
+@keyframes moveBackground { 0% { transform: translate(0, 0); } 100% { transform: translate(50px, 50px); } }
+.footer-content { position: relative; z-index: 1; max-width: 1200px; margin: 0 auto; text-align: center; }
+.footer-title { font-size: var(--text-4xl); font-weight: 900; margin-bottom: var(--spacing-xl); }
+.contact-links { display: flex; justify-content: center; gap: var(--spacing-xl); flex-wrap: wrap; margin: var(--spacing-3xl) 0; }
+.contact-item { display: flex; flex-direction: column; align-items: center; gap: var(--spacing-sm); padding: var(--spacing-xl); background: rgba(255, 255, 255, 0.1); border-radius: var(--radius-2xl); color: white; text-decoration: none; transition: var(--transition-all); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 2px solid rgba(255, 255, 255, 0.2); min-width: 200px; }
+.contact-item:hover { transform: translateY(-5px) scale(1.05); background: rgba(255, 255, 255, 0.2); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); }
+.contact-icon { font-size: var(--text-5xl); }
+.contact-text { font-size: var(--text-xl); font-weight: 800; }
+.contact-number { font-size: var(--text-2xl); font-weight: 900; color: #FFD700; }
+.footer-dedication { background: rgba(255, 255, 255, 0.1); border-radius: var(--radius-2xl); padding: var(--spacing-3xl) var(--spacing-xl); margin: var(--spacing-3xl) auto; max-width: 900px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 3px solid rgba(255, 215, 0, 0.3); }
+.dedication-icon { font-size: 5rem; margin-bottom: var(--spacing-md); }
+.footer-dedication h3 { font-size: var(--text-4xl); margin-bottom: var(--spacing-xl); color: #FFD700; font-weight: 900; }
+.dedication-text { font-size: var(--text-xl); line-height: 2.2; font-weight: 700; font-family: var(--font-ar); text-align: center; }
+.dedication-text strong { color: #FFD700; font-size: var(--text-lg); }
+.footer-developer { border-top: 3px solid rgba(255, 255, 255, 0.3); padding-top: var(--spacing-3xl); margin-top: var(--spacing-3xl); }
+.developer-line { font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--spacing-md); font-family: var(--font-en); }
+.developer-highlight { background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 900; font-size: var(--text-3xl); filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6)); }
+.university-line { font-size: var(--text-xl); font-weight: 700; margin-bottom: var(--spacing-md); font-family: var(--font-en); }
+.copyright-line { font-size: var(--text-base); opacity: 0.9; font-family: var(--font-en); }
+@media (max-width: 1024px) { .header-container { padding: var(--spacing-sm) var(--spacing-md); } .main-nav { width: 100%; justify-content: center; } .main-nav a { font-size: var(--text-sm); padding: 0.6rem 1rem; } }
+@media (max-width: 768px) { html { font-size: 14px; } .dual-text-row { grid-template-columns: 1fr; gap: var(--spacing-md); } .english-side { grid-column: 1; order: 1; } .arrow-separator { grid-column: 1; order: 2; transform: rotate(90deg); margin: var(--spacing-sm) 0; } .arabic-side { grid-column: 1; order: 3; } .flashcard { height: 400px; } .flashcard-front h2 { font-size: var(--text-4xl); } .flashcard-back h2 { font-size: var(--text-3xl); } .flashcard-back h3 { font-size: var(--text-2xl); } .btn-control { padding: 0.75rem 1.5rem; font-size: var(--text-base); } .comparison-header, .comparison-row { grid-template-columns: 1fr; } .contact-links { flex-direction: column; align-items: center; gap: var(--spacing-md); } .contact-item { width: 100%; max-width: 300px; } .footer-dedication { padding: var(--spacing-xl) var(--spacing-md); } .dedication-text { font-size: var(--text-base); } .dedication-icon { font-size: var(--text-5xl); } }
+@media (max-width: 640px) { .site-title { font-size: var(--text-lg); } .developer-name { font-size: var(--text-sm); } .main-nav a { font-size: 0.85rem; padding: 0.5rem 0.75rem; } .page { padding: 100px var(--spacing-sm) var(--spacing-xl); } .concept-slide, .comparison-container, .review-section { padding: var(--spacing-md); } .sub-concept, .professor-explanation, .practical-example, .doctor-note { padding: var(--spacing-lg); } .professor-explanation p, .practical-example p, .doctor-note p { font-size: var(--text-base); } .numbers-container { padding: var(--spacing-md); } .number-highlight { font-size: 4rem; } .review-content { gap: var(--spacing-md); } }
+@media (max-width: 480px) { .flashcard { height: 350px; } }
+</style>
+</head>
+<body>
+<header>
+<div class="header-container">
+<div class="logo-section">
+<div class="site-title">📚 Physical Examination - الفحص الجسدي</div>
+<div class="developer-name">by Mohamed Salah</div>
+</div>
+<nav class="main-nav">
+<a href="#" onclick="navigateToPage('page1', this); return false;" class="active">🎴 Flashcards</a>
+<a href="#" onclick="navigateToPage('page2', this); return false;">📖 Detailed Explanation</a>
+<a href="#" onclick="navigateToPage('page3', this); return false;">🔄 Comparisons</a>
+<a href="#" onclick="navigateToPage('page4', this); return false;">🔢 Important Numbers</a>
+<a href="#" onclick="navigateToPage('page5', this); return false;">📝 Final Review</a>
+<a href="#" onclick="navigateToPage('page6', this); return false;" style="opacity: 0.5; cursor: not-allowed;">❓ Question Bank</a>
+<a href="#" onclick="navigateToPage('page7', this); return false;" style="opacity: 0.5; cursor: not-allowed;">💡 Exam Tricks</a>
+<a href="#" onclick="navigateToPage('page8', this); return false;" style="opacity: 0.5; cursor: not-allowed;">📚 Words Test</a>
+</nav>
+<button class="theme-toggle" onclick="toggleDarkMode()">🌙</button>
+</div>
+</header>
+<!-- Page 1: Flashcards -->
+<div id="page1" class="page active-page">
+<h1>🎴 Flashcards - البطاقات التعليمية</h1>
+<div class="flashcard-section">
+<div class="flashcard" id="flashcard" onclick="flipCard()">
+<div class="flashcard-inner">
+<div class="flashcard-front">
+<h2 id="card-front-text">Physical Examination</h2>
+</div>
+<div class="flashcard-back" id="card-back">
+<!-- AI will populate this -->
+</div>
+</div>
+</div>
+<div class="flashcard-counter">
+<span id="current-card">1</span> / <span id="total-cards">30</span>
+</div>
+<div class="flashcard-controls">
+<button onclick="prevCard()" class="btn-control">⏮️ Previous</button>
+<button onclick="flipCard()" class="btn-control">🔄 Flip</button>
+<button onclick="speakFlashcard()" class="btn-control">🔊 Speak</button>
+<button onclick="nextCard()" class="btn-control">Next ⏭️</button>
+</div>
+</div>
+</div>
+<!-- Page 2: Detailed Explanation -->
+<div id="page2" class="page">
+<h1>📖 Detailed Explanation - الشرح المفصل</h1>
+<div class="concept-slide numbered-section" id="detailed-explanation">
+<!-- AI will populate this -->
+</div>
+</div>
+<!-- Page 3: Comparisons -->
+<div id="page3" class="page">
+<h1>🔄 Key Comparisons - المقارنات الأساسية</h1>
+<div class="comparison-container numbered-section" id="comparisons">
+<!-- AI will populate this -->
+</div>
+</div>
+<!-- Page 4: Important Numbers -->
+<div id="page4" class="page">
+<h1>🔢 Important Numbers - الأرقام المهمة</h1>
+<div class="numbers-container numbered-section" id="important-numbers">
+<!-- AI will populate this -->
+</div>
+</div>
+<!-- Page 5: Final Review -->
+<div id="page5" class="page">
+<h1>📝 Final Review - المراجعة النهائية</h1>
+<div class="review-section numbered-section" id="final-review">
+<!-- AI will populate this -->
+</div>
+</div>
+<!-- Page 6: Placeholder -->
+<div id="page6" class="page">
+<h1>❓ Question Bank - بنك الأسئلة</h1>
+<div class="quiz-container">
+<p>هذا القسم متاح في الجزء الثاني من البرومبت المخصص للأسئلة والتريكات.</p>
+<p>This section is available in the second part of the prompt, which is dedicated to questions and tricks.</p>
+</div>
+</div>
+<!-- Page 7: Placeholder -->
+<div id="page7" class="page">
+<h1>💡 Exam Tricks - تريكات الامتحان</h1>
+<div class="tricks-container">
+<p>هذا القسم متاح في الجزء الثاني من البرومبت المخصص للأسئلة والتريكات.</p>
+<p>This section is available in the second part of the prompt, which is dedicated to questions and tricks.</p>
+</div>
+</div>
+<!-- Page 8: Placeholder -->
+<div id="page8" class="page">
+<h1>📚 Words Test - امتحان الكلمات</h1>
+<div class="words-quiz-container">
+<p>هذا القسم متاح في الجزء الثاني من البرومبت المخصص للأسئلة والتريكات.</p>
+<p>This section is available in the second part of the prompt, which is dedicated to questions and tricks.</p>
+</div>
+</div>
+<footer>
+<div class="footer-content">
+<h3 class="footer-title">📞 Contact Us - تواصل معنا</h3>
+<div class="contact-links">
+<a href="https://wa.me/201121833902" target="_blank" class="contact-item">
+<span class="contact-icon">📱</span>
+<span class="contact-text">WhatsApp</span>
+<span class="contact-number">01121833902</span>
+</a>
+<a href="tel:+201012575443" class="contact-item">
+<span class="contact-icon">📞</span>
+<span class="contact-text">Phone</span>
+<span class="contact-number">01012575443</span>
+</a>
+<a href="https://www.facebook.com/share/14MZDTy8cxk/" target="_blank" class="contact-item">
+<span class="contact-icon">👤</span>
+<span class="contact-text">Facebook</span>
+<span class="contact-number">Follow Us</span>
+</a>
+</div>
+<div class="footer-dedication">
+<div class="dedication-icon">🤲🏻</div>
+<h3>صدقة جارية</h3>
+<p class="dedication-text">
+صدقة جارية لي ولأمواتي وأموات المسلمين جميعاً وأهلي<br><br>
+<strong>اللهم اغفر لهم وارحمهم وعافهم واعف عنهم<br>
+وأكرم نزلهم ووسع مدخلهم<br>
+واغسلهم بالماء والثلج والبرد<br>
+ونقهم من الخطايا كما ينقى الثوب الأبيض من الدنس<br>
+وأبدلهم داراً خيراً من دارهم وأهلاً خيراً من أهلهم<br>
+وأدخلهم الجنة وأعذهم من عذاب القبر ومن عذاب النار<br>
+واجعل قبورهم روضة من رياض الجنة</strong><br><br>
+آمين يا رب العالمين 🤲🏻
+</p>
+</div>
+<div class="footer-developer">
+<p class="developer-line">
+Developed by <span class="developer-highlight">Mohamed Salah</span>
+</p>
+<p class="university-line">
+1st Nurse - KSIU (King Salman International University)
+</p>
+<p class="copyright-line">
+© 2025 - All Rights Reserved
+</p>
+</div>
+</div>
+</footer>
+<script>
+'use strict';
+var lastScroll = 0; window.addEventListener('scroll', function() { var currentScroll = window.pageYOffset; var header = document.querySelector('header'); if (currentScroll > lastScroll && currentScroll > 100) { header.classList.add('hidden'); } else { header.classList.remove('hidden'); } lastScroll = currentScroll; });
+function navigateToPage(pageId, linkElement) { if (pageId === 'page6' || pageId === 'page7' || pageId === 'page8') { alert('هذا القسم متاح في الجزء الثاني من البرومبت. This section is available in the second part of the prompt.'); return; } var pages = document.querySelectorAll('.page'); pages.forEach(function(page) { page.classList.remove('active-page'); }); document.getElementById(pageId).classList.add('active-page'); var links = document.querySelectorAll('.main-nav a'); links.forEach(function(link) { link.classList.remove('active'); }); linkElement.classList.add('active'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function toggleDarkMode() { document.body.classList.toggle('dark-mode'); var isDark = document.body.classList.contains('dark-mode'); localStorage.setItem('darkMode', isDark); document.querySelector('.theme-toggle').textContent = isDark ? '☀️' : '🌙'; }
+var flashcardsData = [
+    {
+        front: "Physical Examination",
+        back: {
+            term: "Physical Examination",
+            translation: "الفحص الجسدي",
+            english: "A systematic approach of collecting objective data about health status through detailed evaluation of patient's body structures, organs, or systems using examiner's senses (visual, tactile, olfactory and auditory).",
+            arabic: "نهج منهجي لجمع البيانات الموضوعية عن الحالة الصحية من خلال تقييم مفصل لهياكل جسم المريض وأعضائه أو أنظمته باستخدام حواس الفاحص (البصرية واللمسية والشمية والسمعية)."
+        }
+    },
+    {
+        front: "General Survey",
+        back: {
+            term: "General Survey",
+            translation: "المسح العام",
+            english: "The overall impression of a person's health status, including physical appearance, body structure, mobility, and behavior.",
+            arabic: "الانطباع العام لحالة الشخص الصحية، بما في ذلك المظهر الجسدي، وبنية الجسم، والحركة، والسلوك."
+        }
+    },
+    {
+        front: "Vital Signs",
+        back: {
+            term: "Vital Signs",
+            translation: "العلامات الحيوية",
+            english: "Measurements of the body's basic functions, including temperature, pulse, respiration, and blood pressure.",
+            arabic: "قياسات الوظائف الأساسية للجسم، بما في ذلك درجة الحرارة، والنبض، والتنفس، وضغط الدم."
+        }
+    },
+    {
+        front: "Inspection",
+        back: {
+            term: "Inspection",
+            translation: "الفحص البصري",
+            english: "The systematic and thorough observation of the client and specific areas of the body, examining for changes in color, size, location, texture, symmetry, odors, and sounds.",
+            arabic: "الملاحظة المنهجية والشاملة للمريض ومناطق محددة من الجسم، وفحص التغيرات في اللون والحجم والموقع والملمس والتماثل والروائح والأصوات."
+        }
+    },
+    {
+        front: "Palpation",
+        back: {
+            term: "Palpation",
+            translation: "الجس",
+            english: "Assessing the characteristics of an organ or body part by touching and feeling it with hands or fingertips to determine texture, temperature, moisture, motion, and consistency.",
+            arabic: "تقييم خصائص عضو أو جزء من الجسم عن طريق لمسه والشعور به باليدين أو أطراف الأصابع لتحديد الملمس ودرجة الحرارة والرطوبة والحركة والاتساق."
+        }
+    },
+    {
+        front: "Light Palpation",
+        back: {
+            term: "Light Palpation",
+            translation: "الجس الخفيف",
+            english: "A technique used to feel for pulses, check muscle tone, assess for tenderness, surface skin texture, temperature and moisture.",
+            arabic: "تقنية تستخدم للشعور بالنبض، وفحص نغمة العضلات، وتقييم الألم، وملمس سطح الجلد، ودرجة الحرارة والرطوبة."
+        }
+    },
+    {
+        front: "Moderate Palpation",
+        back: {
+            term: "Moderate Palpation",
+            translation: "الجس المعتدل",
+            english: "A technique that depresses the skin surface from 1-2 cm to palpate body organs and masses, noting size, consistency and mobility.",
+            arabic: "تقنية تضغط على سطح الجلد من 1-2 سم لجس أعضاء الجسم والكتلات، مع ملاحظة الحجم والاتساق والحركة."
+        }
+    },
+    {
+        front: "Deep Palpation",
+        back: {
+            term: "Deep Palpation",
+            translation: "الجس العميق",
+            english: "A technique with surface depression between 2.5-5 cm to identify abdominal organs or structures covered by thick muscles and abdominal masses.",
+            arabic: "تقنية مع انخفاض السطح بين 2.5-5 سم لتحديد أعضاء البطن أو الهياكل المغطاة بالعضلات السميكة وكتل البطن."
+        }
+    },
+    {
+        front: "Bimanual Palpation",
+        back: {
+            term: "Bimanual Palpation",
+            translation: "الجس ثنائي اليد",
+            english: "A technique using two hands, placing one on each side of the body part, using one hand to apply pressure and the other to feel the structure.",
+            arabic: "تقنية تستخدم يدين، بوضع واحدة على كل جانب من جزء الجسم، باستخدام يد واحدة لتطبيق الضغط والأخرى للشعور بالهيكل."
+        }
+    },
+    {
+        front: "Percussion",
+        back: {
+            term: "Percussion",
+            translation: "القرع",
+            english: "Tapping the person's skin with short sharp strokes to assess underlying structures by the sounds produced.",
+            arabic: "نقر جلد الشخص بضربات قصيرة وحادة لتقييم الهياكل الأساسية من خلال الأصوات الناتجة."
+        }
+    },
+    {
+        front: "Resonance",
+        back: {
+            term: "Resonance",
+            translation: "الرنين",
+            english: "A hollow sound heard over part air and part solid structures, such as normal lung tissue.",
+            arabic: "صوت أجوف يُسمع فوق هياكل جزئية الهواء وجزئية صلبة، مثل أنسجة الرئة الطبيعية."
+        }
+    },
+    {
+        front: "Hyper resonance",
+        back: {
+            term: "Hyper resonance",
+            translation: "الرنين الزائد",
+            english: "A booming sound heard over mostly air structures, such as lungs with emphysema.",
+            arabic: "صوت مدوٍ يُسمع فوق هياكل هوائية في الغالب، مثل الرئتين المصابتين بانتفاخ الرئة."
+        }
+    },
+    {
+        front: "Tympany",
+        back: {
+            term: "Tympany",
+            translation: "الطنين",
+            english: "A musical or drum-like sound heard over air, such as the stomach or puffed-out cheek.",
+            arabic: "صوت موسيقي أو يشبه الطبل يُسمع فوق الهواء، مثل المعدة أو الخد المنتفخ."
+        }
+    },
+    {
+        front: "Dullness",
+        back: {
+            term: "Dullness",
+            translation: "الخفوت",
+            english: "A thud sound heard over more solid tissue, such as the diaphragm, liver, enlarged spleen, or a full bladder.",
+            arabic: "صوت خافت يُسمع فوق الأنسجة الأكثر صلابة، مثل الحجاب الحاجز، والكبد، والطحال المتضخم، أو المثانة الممتلئة."
+        }
+    },
+    {
+        front: "Flatness",
+        back: {
+            term: "Flatness",
+            translation: "الاستواء",
+            english: "An extremely dull sound heard over very dense tissue, such as muscle or bone.",
+            arabic: "صوت خافت للغاية يُسمع فوق الأنسجة الكثيفة جداً، مثل العضلات أو العظام."
+        }
+    },
+    {
+        front: "Auscultation",
+        back: {
+            term: "Auscultation",
+            translation: "الاستماع",
+            english: "Listening with a stethoscope to sounds produced by organs such as the heart, lungs, blood vessels, and intestines.",
+            arabic: "الاستماع باستخدام السماعة الطبية للأصوات الصادرة عن الأعضاء مثل القلب والرئتين والأوعية الدموية والأمعاء."
+        }
+    },
+    {
+        front: "Diaphragm of Stethoscope",
+        back: {
+            term: "Diaphragm of Stethoscope",
+            translation: "غشاء السماعة الطبية",
+            english: "The flat part of the stethoscope used to listen to high-pitched sounds such as normal heart sounds, breath sounds, and bowel sounds.",
+            arabic: "الجزء المسطح من السماعة الطبية المستخدم للاستماع إلى الأصوات عالية النبرة مثل أصوات القلب الطبيعية وأصوات التنفس وأصوات الأمعاء."
+        }
+    },
+    {
+        front: "Bell of Stethoscope",
+        back: {
+            term: "Bell of Stethoscope",
+            translation: "جرس السماعة الطبية",
+            english: "The cup-shaped part of the stethoscope used to listen for low-pitched sounds such as abnormal heart sounds, bruits, or murmurs.",
+            arabic: "الجزء على شكل كوب من السماعة الطبية المستخدم للاستماع إلى الأصوات منخفضة النبرة مثل أصوات القلب غير الطبيعية أو الأصوات المميزة أو اللغط."
+        }
+    },
+    {
+        front: "Olfaction",
+        back: {
+            term: "Olfaction",
+            translation: "الشم",
+            english: "The sense of smell used during assessment to detect abnormalities in body systems through body odors.",
+            arabic: "حاسة الشم المستخدمة خلال التقييم للكشف عن التشوهات في أنظمة الجسم من خلال روائح الجسم."
+        }
+    },
+    {
+        front: "Laboratory Data",
+        back: {
+            term: "Laboratory Data",
+            translation: "البيانات المختبرية",
+            english: "Results of laboratory tests that provide objective data to identify changes in patient health states and help confirm suspected problems.",
+            arabic: "نتائج الاختبارات المعملية التي توفر بيانات موضوعية لتحديد التغيرات في الحالات الصحية للمريض والمساعدة في تأكيد المشاكل المشتبه بها."
+        }
+    },
+    {
+        front: "Diagnostic Data",
+        back: {
+            term: "Diagnostic Data",
+            translation: "البيانات التشخيصية",
+            english: "Results from diagnostic procedures that help identify health problems and determine the effectiveness of interventions.",
+            arabic: "نتائج الإجراءات التشخيصية التي تساعد في تحديد المشاكل الصحية وتحديد فعالية التدخلات."
+        }
+    },
+    {
+        front: "Objective Data",
+        back: {
+            term: "Objective Data",
+            translation: "البيانات الموضوعية",
+            english: "Information that can be observed, measured, or verified by the healthcare provider, such as vital signs, physical examination findings, and laboratory results.",
+            arabic: "معلومات يمكن ملاحظتها أو قياسها أو التحقق منها من قبل مقدم الرعاية الصحية، مثل العلامات الحيوية، ونتائج الفحص الجسدي، ونتائج المختبر."
+        }
+    },
+    {
+        front: "Subjective Data",
+        back: {
+            term: "Subjective Data",
+            translation: "البيانات الذاتية",
+            english: "Information that the patient tells the healthcare provider, such as symptoms, feelings, and perceptions.",
+            arabic: "معلومات يخبرها المريض لمقدم الرعاية الصحية، مثل الأعراض والمشاعر والإدراكات."
+        }
+    },
+    {
+        front: "Client Positioning",
+        back: {
+            term: "Client Positioning",
+            translation: "وضعية المريض",
+            english: "The arrangement of a patient's body to facilitate examination, treatment, or comfort, such as sitting, supine, or lateral positions.",
+            arabic: "ترتيب جسم المريض لتسهيل الفحص أو العلاج أو الراحة، مثل الوضعيات الجلوس أو الاستلقاء على الظهر أو الجانبية."
+        }
+    },
+    {
+        front: "Fine Palpation",
+        back: {
+            term: "Fine Palpation",
+            translation: "الجس الدقيق",
+            english: "Using fingertips to assess pulse, texture, moisture, masses, size, consistency, shape, and crepitus.",
+            arabic: "استخدام أطراف الأصابع لتقييم النبض والملمس والرطوبة والكتل والحجم والاتساق والشكل والفرقعة."
+        }
+    },
+    {
+        front: "Palmar Surface Palpation",
+        back: {
+            term: "Palmar Surface Palpation",
+            translation: "جس راحة اليد",
+            english: "Using the palm of the hand to assess vibration.",
+            arabic: "استخدام راحة اليد لتقييم الاهتزاز."
+        }
+    },
+    {
+        front: "Dorsal Surface Palpation",
+        back: {
+            term: "Dorsal Surface Palpation",
+            translation: "جس ظهر اليد",
+            english: "Using the back of the hand to assess temperature.",
+            arabic: "استخدام ظهر اليد لتقييم درجة الحرارة."
+        }
+    },
+    {
+        front: "Crepitus",
+        back: {
+            term: "Crepitus",
+            translation: "الفرقعة",
+            english: "A crackling or grating sound or sensation felt under the skin, often over joints or in the lungs.",
+            arabic: "صوت أو إحساس بالتكسر أو الاحتكاك يُحس تحت الجلد، غالباً فوق المفاصل أو في الرئتين."
+        }
+    },
+    {
+        front: "Ammonia Odor",
+        back: {
+            term: "Ammonia Odor",
+            translation: "رائحة الأمونيا",
+            english: "A distinctive smell from urine that may indicate a urinary tract infection.",
+            arabic: "رائحة مميزة من البول قد تشير إلى عدوى المسالك البولية."
+        }
+    },
+    {
+        front: "Halitosis",
+        back: {
+            term: "Halitosis",
+            translation: "رائحة الفم الكريهة",
+            english: "Bad breath from the oral cavity that may indicate poor dental hygiene or other health problems.",
+            arabic: "رائحة كريهة من تجويف الفم قد تشير إلى سوء نظافة الأسنان أو مشاكل صحية أخرى."
+        }
+    },
+    {
+        front: "Systematic Approach",
+        back: {
+            term: "Systematic Approach",
+            translation: "النهج المنهجي",
+            english: "A methodical and organized way of conducting an examination to ensure all areas are assessed thoroughly.",
+            arabic: "طريقة منظمة ومنهجية لإجراء الفحص لضمان تقييم جميع المناطق بشكل شامل."
+        }
+    }
+];
+var currentCardIndex = 0;
+function updateFlashcard() { var card = flashcardsData[currentCardIndex]; document.getElementById('card-front-text').textContent = card.front; document.getElementById('current-card').textContent = currentCardIndex + 1; document.getElementById('total-cards').textContent = flashcardsData.length; var backDiv = document.getElementById('card-back'); backDiv.innerHTML = '<h2>' + card.back.term + '</h2><h3>(' + card.back.translation + ')</h3><div class="dual-text-row"><div class="english-side">' + card.back.english + '</div><div class="arrow-separator"></div><div class="arabic-side">' + card.back.arabic + '</div></div>'; }
+function flipCard() { document.getElementById('flashcard').classList.toggle('flipped'); }
+function nextCard() { if (currentCardIndex < flashcardsData.length - 1) { currentCardIndex++; document.getElementById('flashcard').classList.remove('flipped'); updateFlashcard(); } }
+function prevCard() { if (currentCardIndex > 0) { currentCardIndex--; document.getElementById('flashcard').classList.remove('flipped'); updateFlashcard(); } }
+function speakFlashcard() { var card = flashcardsData[currentCardIndex]; if ('speechSynthesis' in window) { window.speechSynthesis.cancel(); var utterance = new SpeechSynthesisUtterance(card.back.term); utterance.lang = 'en-US'; window.speechSynthesis.speak(utterance); } }
+
+// Populate Detailed Explanation page
+function populateDetailedExplanation() {
+    var container = document.getElementById('detailed-explanation');
+    
+    // Section 1: Definition of Physical Examination
+    var section1 = document.createElement('div');
+    section1.className = 'numbered-item';
+    section1.innerHTML = `
+        <h2>1. Definition of Physical Examination - تعريف الفحص الجسدي</h2>
+        
+        <div class="sub-concept">
+            <h3>What is Physical Examination? - ما هو الفحص الجسدي؟</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Physical examination</span> is a <span class="highlight highlight-1">systematic approach</span> of collecting <span class="highlight highlight-3">objective data</span> about health status. It employs through detailed evaluation of patient's all body structures, organs, or systems by use of examiner's senses (visual, tactile, olfactory and auditory).
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الفحص الجسدي</span> هو <span class="highlight highlight-1">نهج منهجي</span> لجمع <span class="highlight highlight-3">البيانات الموضوعية</span> عن الحالة الصحية. يتم من خلال التقييم المفصل لهياكل جسم المريض وأعضائه أو أنظمته باستخدام حواس الفاحص (البصرية واللمسية والشمية والسمعية).
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Think of physical examination as a detective investigating a case. Just as a detective gathers evidence systematically, a healthcare provider uses physical examination to collect objective data about a patient's health. The key word here is <span class="highlight highlight-1">systematic</span> - meaning we follow a specific order and method to ensure we don't miss anything important. We use our senses - <span class="highlight highlight-3">sight</span> (inspection), <span class="highlight highlight-3">touch</span> (palpation), <span class="highlight highlight-3">hearing</span> (auscultation), and even <span class="highlight highlight-3">smell</span> (olfaction) - to gather clues about the patient's health status.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        فكر في الفحص الجسدي كمحقق يحقق في قضية. تمامًا كما يجمع المحقق الأدلة بشكل منهجي، يستخدم مقدم الرعاية الصحية الفحص الجسدي لجمع بيانات موضوعية عن صحة المريض. الكلمة الرئيسية هنا هي <span class="highlight highlight-1">منهجي</span> - مما يعني أننا نتبع ترتيبًا وطريقة محددين لضمان عدم تفويت أي شيء مهم. نستخدم حواسنا - <span class="highlight highlight-3">البصر</span> (الفحص البصري)، و<span class="highlight highlight-3">اللمس</span> (الجس)، و<span class="highlight highlight-3">السمع</span> (الاستماع)، وحتى <span class="highlight highlight-3">الشم</span> (الشم) - لجمع الأدلة حول الحالة الصحية للمريض.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When a patient comes to the emergency department with abdominal pain, a nurse will perform a physical examination by first <span class="highlight highlight-2">inspecting</span> the abdomen for any visible abnormalities, then <span class="highlight highlight-2">palpating</span> different areas to identify tenderness or masses, <span class="highlight highlight-2">percussing</span> to assess underlying structures, and finally <span class="highlight highlight-2">auscultating</span> bowel sounds with a stethoscope. This systematic approach helps identify potential causes of the pain.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عندما يأتي مريض إلى قسم الطوارئ يعاني من آلام في البطن، يقوم الممرض بإجراء فحص جسدي عن طريق <span class="highlight highlight-2">فحص</span> البطن بصريًا بحثًا عن أي تشوهات مرئية، ثم <span class="highlight highlight-2">جس</span> مناطق مختلفة لتحديد الألم أو الكتل، و<span class="highlight highlight-2">قرع</span> لتقييم الهياكل الأساسية، وأخيرًا <span class="highlight highlight-2">الاستماع</span> إلى أصوات الأمعاء باستخدام السماعة الطبية. هذا النهج المنهجي يساعد في تحديد الأسباب المحتملة للألم.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(section1);
+    
+    // Section 2: Components of Physical Examination
+    var section2 = document.createElement('div');
+    section2.className = 'numbered-item';
+    section2.innerHTML = `
+        <h2>2. Components of Physical Examination - مكونات الفحص الجسدي</h2>
+        
+        <div class="sub-concept">
+            <h3>General Survey - المسح العام</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    The <span class="highlight highlight-2">general survey</span> is the overall impression of a person's health status, including physical appearance, body structure, mobility, and behavior. It begins the moment you first see the patient and continues throughout the examination.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">المسح العام</span> هو الانطباع العام لحالة الشخص الصحية، بما في ذلك المظهر الجسدي، وبنية الجسم، والحركة، والسلوك. يبدأ من اللحظة التي ترى فيها المريض لأول مرة ويستمر طوال الفحص.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        The general survey is like watching a movie trailer before seeing the full film. It gives you a quick preview of the patient's overall health status. You're looking for signs that might indicate underlying health problems. For example, is the patient well-groomed or disheveled? Are they alert and oriented or confused? Do they appear to be in pain or comfortable? These observations provide valuable clues before you even begin the hands-on examination.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        المسح العام يشبه مشاهدة معاينة الفيلم قبل رؤية الفيلم الكامل. يمنحك معاينة سريعة للحالة الصحية العامة للمريض. تبحث عن علامات قد تشير إلى مشاكل صحية كامنة. على سبيل المثال، هل المريض مهندم أم غير مرتب؟ هل هو منتبه ومتجه أم مرتبك؟ هل يبدو أنه يعاني من الألم أم مرتاح؟ هذه الملاحظات توفر أدلة قيمة قبل أن تبدأ حتى الفحص العملي.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Vital Signs Measurement - قياس العلامات الحيوية</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Vital signs</span> are measurements of the body's basic functions, including <span class="highlight highlight-3">temperature</span>, <span class="highlight highlight-3">pulse</span>, <span class="highlight highlight-3">respiration</span>, and <span class="highlight highlight-3">blood pressure</span>. These measurements provide important information about the body's functioning and can indicate potential health problems.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">العلامات الحيوية</span> هي قياسات الوظائف الأساسية للجسم، بما في ذلك <span class="highlight highlight-3">درجة الحرارة</span>، و<span class="highlight highlight-3">النبض</span>، و<span class="highlight highlight-3">التنفس</span>، و<span class="highlight highlight-3">ضغط الدم</span>. توفر هذه القياسات معلومات مهمة عن عمل الجسم ويمكن أن تشير إلى مشاكل صحية محتملة.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        A patient with a fever will have an elevated temperature, often accompanied by an increased pulse rate (approximately 10 beats per minute for each degree of temperature increase). This relationship between temperature and pulse is an important physiological response that healthcare providers monitor closely. Similarly, a patient with respiratory distress will have an increased respiratory rate and may show changes in blood pressure.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        المريض الذي يعاني من الحمى سيكون لديه درجة حرارة مرتفعة، وغالبًا ما يصاحبها زيادة في معدل النبض (حوالي 10 نبضات في الدقيقة لكل درجة زيادة في درجة الحرارة). هذه العلاقة بين درجة الحرارة والنبض هي استجابة فسيولوجية مهمة يراقبها مقدمو الرعاية الصحية عن كثب. وبالمثل، المريض الذي يعاني من ضائقة تنفسية سيكون لديه معدل تنفس متزايد وقد يظهر تغيرات في ضغط الدم.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Height and Weight Measurement - قياس الطول والوزن</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Height and weight</span> measurements are important for assessing growth patterns in children, nutritional status, and calculating medication dosages. They are also used to determine the <span class="highlight highlight-3">Body Mass Index (BMI)</span>, which helps identify whether a person is underweight, normal weight, overweight, or obese.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    قياسات <span class="highlight highlight-2">الطول والوزن</span> مهمة لتقييم أنماط النمو لدى الأطفال، والحالة الغذائية، وحساب جرعات الأدوية. كما تُستخدم لتحديد <span class="highlight highlight-3">مؤشر كتلة الجسم (BMI)</span>، مما يساعد في تحديد ما إذا كان الشخص نحيفًا أو طبيعي الوزن أو يعاني من زيادة الوزن أو السمنة.
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When measuring height and weight, ensure proper technique. For height, the patient should stand straight against a wall with feet together, heels, buttocks, shoulders, and back of head touching the wall. For weight, use a calibrated scale and have the patient remove heavy clothing and shoes. These measurements should be taken at the same time of day when possible, as they can fluctuate throughout the day.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عند قياس الطول والوزن، تأكد من التقنية الصحيحة. للطول، يجب أن يقف المريض مستقيمًا مقابل الحائط مع وضع القدمين معًا، وملامسة الكعبين والأرداف والكتفين وظهر الرأس للحائط. للوزن، استخدم ميزانًا معايرًا واطلب من المريض إزالة الملابس الثقيلة والأحذية. يجب أخذ هذه القياسات في نفس الوقت من اليوم عند الإمكان، حيث يمكن أن تتقلب طوال اليوم.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Body System Examination - فحص أجهزة الجسم</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Body system examination</span> involves a detailed assessment of each body system, including the cardiovascular, respiratory, gastrointestinal, neurological, musculoskeletal, and other systems. Each system requires specific examination techniques and focuses on different aspects of physical assessment.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">فحص أجهزة الجسم</span> يتضمن تقييمًا مفصلاً لكل جهاز في الجسم، بما في ذلك الأجهزة القلبية الوعائية والتنفسية والجهاز الهضمي والعصبي والعضلي الهيكلي وغيرها. يتطلب كل جهاز تقنيات فحص محددة ويركز على جوانب مختلفة من التقييم الجسدي.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        During a cardiovascular examination, a nurse would inspect the chest for pulsations, palpate for thrills, auscultate heart sounds, and check peripheral pulses. For a respiratory examination, the nurse would inspect chest movement, palpate for tenderness, percuss the chest to assess lung fields, and auscultate breath sounds. Each system has its own specific sequence and techniques that provide valuable information about that system's functioning.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        أثناء الفحص القلبي الوعائي، يقوم الممرض بفحص الصدر بحثًا عن النبضات، وجس الاهتزازات، والاستماع إلى أصوات القلب، وفحص النبض الطرفي. بالنسبة للفحص التنفسي، يقوم الممرض بفحص حركة الصدر، وجس الألم، وقرع الصدر لتقييم حقول الرئة، والاستماع إلى أصوات التنفس. لكل جهاز تسلسله وتقنياته الخاصة التي توفر معلومات قيمة عن عمل هذا الجهاز.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(section2);
+    
+    // Section 3: Techniques of Physical Examination
+    var section3 = document.createElement('div');
+    section3.className = 'numbered-item';
+    section3.innerHTML = `
+        <h2>3. Techniques of Physical Examination - تقنيات الفحص الجسدي</h2>
+        
+        <div class="sub-concept">
+            <h3>Inspection - الفحص البصري</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Inspection</span> is the systematic and thorough observation of the client and specific areas of the body. It includes examining the client for changes in skin color, temperature, or both; observing a wound for signs of healing or infection; or generally noting color, size, location, texture, symmetry, odors, and sounds.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الفحص البصري</span> هو الملاحظة المنهجية والشاملة للمريض ومناطق محددة من الجسم. يشمل فحص المريض بحثًا عن تغيرات في لون الجلد أو درجة الحرارة أو كليهما؛ وملاحظة الجرح بحثًا عن علامات الشفاء أو العدوى؛ أو ملاحظة اللون والحجم والموقع والملمس والتماثل والروائح والأصوات بشكل عام.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Inspection is the first and most frequently used examination technique. It's like being a detective who carefully observes the crime scene for clues. Good lighting is essential for effective inspection - natural light is best when available. When inspecting, you should compare bilateral structures (left vs. right) for symmetry. For example, when examining the lungs, you should observe chest movement on both sides to ensure they're moving equally. Remember to expose only the area being examined to maintain the patient's dignity and comfort.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        الفحص البصري هو أول تقنية فحص وأكثرها استخدامًا. إنه مثل أن تكون محققًا يلاحظ بعناية مسرح الجريمة بحثًا عن أدلة. الإضاءة الجيدة ضرورية للفحص البصري الفعال - الضوء الطبيعي هو الأفضل عند توفره. عند الفحص، يجب مقارنة الهياكل الثنائية (اليسار مقابل اليمين) من حيث التماثل. على سبيل المثال، عند فحص الرئتين، يجب ملاحظة حركة الصدر على كلا الجانبين لضمان تحركهما بالتساوي. تذكر أن تعرض فقط المنطقة التي يتم فحصها للحفاظ على كرامة المريض وراحته.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Guidelines for effective inspection: Be systematic in your approach; fully expose the area to be inspected while covering other body parts to respect the patient's dignity; use good light, preferably natural light; maintain comfortable room temperature; observe color, shape, size, symmetry, position, and movement; and compare bilateral structures for similarities and differences.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        إرشادات للفحص البصري الفعال: كن منهجيًا في نهجك؛ اعرض المنطقة التي سيتم فحصها بالكامل مع تغطية أجزاء الجسم الأخرى لاحترام كرامة المريض؛ استخدم إضاءة جيدة، ويفضل الضوء الطبيعي؛ حافظ على درجة حرارة الغرفة المريحة؛ لاحظ اللون والشكل والحجم والتماثل والموضع والحركة؛ وقارن الهياكل الثنائية من حيث التشابه والاختلاف.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Palpation - الجس</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Palpation</span> is assessing the characteristics of an organ or body part by touching and feeling it with the hands or fingertips. The process of palpation provides information about texture, temperature, moisture, motion, and consistency or firmness of structures (solid vs. fluid). Palpation detects abnormal conditions, such as enlarged organs, tumors, or fluid in a cavity.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الجس</span> هو تقييم خصائص عضو أو جزء من الجسم عن طريق لمسه والشعور به باليدين أو أطراف الأصابع. عملية الجس توفر معلومات عن الملمس ودرجة الحرارة والرطوبة والحركة واتساق أو صلابة الهياكل (صلبة مقابل سائلة). يكتشف الجس الحالات غير الطبيعية، مثل الأعضاء المتضخمة، أو الأورام، أو السوائل في تجويف.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Palpation is like reading Braille with your hands - you're feeling for patterns and abnormalities that your eyes can't see. Different parts of your hand are sensitive to different sensations: fingertips are best for fine details like pulses or small masses; the palm is good for detecting vibrations; and the back of your hand is most sensitive to temperature differences. When palpating, always start with light palpation before proceeding to deeper palpation, and palpate tender areas last to minimize patient discomfort.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        الجس يشبه قراءة بريل بيديك - تشعر بالأنماط والتشوهات التي لا تستطيع عيناك رؤيتها. أجزاء مختلفة من يدك حساسة لإحساسات مختلفة: أطراف الأصابع هي الأفضل للتفاصيل الدقيقة مثل النبض أو الكتل الصغيرة؛ راحة اليد جيدة لاكتشاف الاهتزازات؛ وظهر يدك هو الأكثر حساسية للاختلافات في درجة الحرارة. عند الجس، ابدأ دائمًا بالجس الخفيف قبل الانتقال إلى الجس الأعمق، وجس المناطق المؤلمة في النهاية لتقليل إزعاج المريض.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When examining the abdomen, a nurse would start with light palpation to assess surface characteristics and tenderness, then proceed to moderate palpation (depressing the skin 1-2 cm) to feel for organs and masses, and finally deep palpation (depressing 2.5-5 cm) to identify deeper structures. For specific organs like the uterus or gallbladder, bimanual palpation might be used, with one hand applying pressure while the other feels the structure.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عند فحص البطن، يبدأ الممرض بالجس الخفيف لتقييم الخصائص السطحية والألم، ثم ينتقل إلى الجس المعتدل (ضغط الجلد 1-2 سم) للشعور بالأعضاء والكتل، وأخيرًا الجس العميق (ضغط 2.5-5 سم) لتحديد الهياكل الأعمق. لأعضاء محددة مثل الرحم أو المرارة، يمكن استخدام الجس ثنائي اليد، حيث تطبق يد واحدة الضغط بينما تشعر الأخرى بالهيكل.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Types of Palpation - أنواع الجس</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    There are four main types of palpation: <span class="highlight highlight-3">Light palpation</span> (to feel for pulses, check muscle tone, assess for tenderness, surface skin texture, temperature and moisture), <span class="highlight highlight-3">Moderate palpation</span> (depressing the skin surface from 1-2 cm to palpate body organs and masses), <span class="highlight highlight-3">Deep palpation</span> (surface depression between 2.5-5 cm to identify abdominal organs or structures covered by thick muscles), and <span class="highlight highlight-3">Bimanual palpation</span> (using two hands, placing one on each side of the body part).
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    هناك أربعة أنواع رئيسية من الجس: <span class="highlight highlight-3">الجس الخفيف</span> (للشعور بالنبض، وفحص نغمة العضلات، وتقييم الألم، وملمس سطح الجلد، ودرجة الحرارة والرطوبة)، و<span class="highlight highlight-3">الجس المعتدل</span> (ضغط سطح الجلد من 1-2 سم لجس أعضاء الجسم والكتل)، و<span class="highlight highlight-3">الجس العميق</span> (انخفاض السطح بين 2.5-5 سم لتحديد أعضاء البطن أو الهياكل المغطاة بالعضلات السميكة)، و<span class="highlight highlight-3">الجس ثنائي اليد</span> (باستخدام يدين، بوضع واحدة على كل جانب من جزء الجسم).
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Principles for accurate palpation: Examiner's fingernails should be short; start with light then deep palpation; tender areas are palpated last; client must relax during palpation; tell the client to take slow deep breaths to enhance muscle relaxation. These principles ensure patient comfort and examination accuracy.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        مبادئ الجس الدقيق: يجب أن تكون أظافر الفاحص قصيرة؛ ابدأ بالجس الخفيف ثم العميق؛ يتم جس المناطق المؤلمة في النهاية؛ يجب أن يسترخي العميل أثناء الجس؛ أخبر العميل بأخذ أنفاس عميقة وبطيئة لتعزيز استرخاء العضلات. تضمن هذه المبادئ راحة المريض ودقة الفحص.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Percussion - القرع</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Percussion</span> is tapping the person's skin with short sharp strokes to assess underlying structures. It is done by placing the index or middle finger of the non-dominant hand firmly on the surface to be percussed. Only the finger should have contact with the skin surface. Raise the other fingers and heel of the hand off the surface. Deliver one to three taps and then move the non-dominant finger to another area.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">القرع</span> هو نقر جلد الشخص بضربات قصيرة وحادة لتقييم الهياكل الأساسية. يتم عن طريق وضع السبابة أو الإصبع الأوسط من اليد غير المهيمنة بإحكام على السطح المراد قرعه. يجب أن يكون الإصبع فقط على اتصال بسطح الجلد. ارفع الأصابع الأخرى وكعب اليد عن السطح. قم بتسليم نقرة إلى ثلاث نقرات ثم انقل الإصبع غير المهيمن إلى منطقة أخرى.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Percussion is like tapping on a watermelon to determine if it's ripe - you're listening to the sound produced to understand what's underneath. Different tissues produce different sounds when percussed: air-filled structures (like normal lungs) produce a resonant sound; dense structures (like liver or muscle) produce a dull sound; and air-filled structures with a solid boundary (like stomach) produce a tympanic sound. By interpreting these sounds, healthcare providers can determine the size, location, and density of underlying structures without invasive procedures.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        القرع يشبه النقر على البطيخ لتحديد ما إذا كان ناضجًا - تستمع إلى الصوت الناتج لفهم ما هو تحته. تنتج الأنسجة المختلفة أصواتًا مختلفة عند قرعها: الهياكل المملوءة بالهواء (مثل الرئتين الطبيعية) تنتج صوتًا رنانًا؛ الهياكل الكثيفة (مثل الكبد أو العضلات) تنتج صوتًا خافتًا؛ والهياكل المملوءة بالهواء بحدود صلبة (مثل المعدة) تنتج صوتًا طبليًا. من خلال تفسير هذه الأصوات، يمكن لمقدمي الرعاية الصحية تحديد حجم وموقع وكثافة الهياكل الأساسية دون إجراءات جراحية.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When examining the lungs, a nurse would percuss in a systematic pattern, moving from the areas of resonance (normal lung tissue) to areas where dullness might be present (indicating consolidation or fluid). The change in sound from resonance to dullness helps identify the boundaries of the lungs and any potential abnormalities. Similarly, when examining the abdomen, percussion helps determine the size of the liver and spleen and detect the presence of fluid (ascites).
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عند فحص الرئتين، يقوم الممرض بالقرع بنمط منهجي، منتقلًا من مناطق الرنين (أنسجة الرئة الطبيعية) إلى مناطق قد يكون فيها الخفوت (مما يشير إلى التصلب أو السوائل). التغير في الصوت من الرنين إلى الخفوت يساعد في تحديد حدود الرئتين وأي تشوهات محتملة. وبالمثل، عند فحص البطن، يساعد القرع في تحديد حجم الكبد والطحال وكشف وجود سوائل (استسقاء).
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Percussion Sounds - أصوات القرع</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    There are five main percussion sounds: <span class="highlight highlight-3">Resonance</span> (hollow sound over normal lung), <span class="highlight highlight-3">Hyper resonance</span> (booming sound over lungs with emphysema), <span class="highlight highlight-3">Tympany</span> (musical/drum sound over air-filled structures like stomach), <span class="highlight highlight-3">Dullness</span> (thud sound over dense structures like liver), and <span class="highlight highlight-3">Flatness</span> (extremely dull sound over very dense tissue like muscle or bone).
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    هناك خمسة أصوات قرع رئيسية: <span class="highlight highlight-3">الرنين</span> (صوت أجوف فوق الرئة الطبيعية)، و<span class="highlight highlight-3">الرنين الزائد</span> (صوت مدوٍ فوق الرئتين المصابتين بانتفاخ الرئة)، و<span class="highlight highlight-3">الطنين</span> (صوت موسيقي/طبلي فوق الهياكل المملوءة بالهواء مثل المعدة)، و<span class="highlight highlight-3">الخفوت</span> (صوت خافت فوق الهياكل الكثيفة مثل الكبد)، و<span class="highlight highlight-3">الاستواء</span> (صوت خافت للغاية فوق الأنسجة الكثيفة جدًا مثل العضلات أو العظام).
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Auscultation - الاستماع</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Auscultation</span> is listening with a stethoscope to sounds produced by organs such as the heart, lungs, blood vessels, and intestines. It is used to detect the presence of normal and abnormal sounds and to assess them in terms of loudness, pitch, quality, frequency, and duration.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الاستماع</span> هو الاستماع باستخدام السماعة الطبية للأصوات الصادرة عن الأعضاء مثل القلب والرئتين والأوعية الدموية والأمعاء. يُستخدم للكشف عن وجود الأصوات الطبيعية وغير الطبيعية وتقييمها من حيث الشدة والطبقة والجودة والتكرار والمدة.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Auscultation is like being a sound engineer analyzing audio recordings - you're listening for specific patterns and abnormalities in the sounds produced by the body. The stethoscope has two main parts: the diaphragm (for high-pitched sounds) and the bell (for low-pitched sounds). When auscultating, ensure a quiet environment and place the stethoscope directly on bare skin for best sound transmission. Always compare sounds on bilateral structures (e.g., left lung vs. right lung) to detect asymmetry.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        الاستماع يشبه أن تكون مهندس صوت يحلل التسجيلات الصوتية - تستمع إلى أنماط محددة وتشوهات في الأصوات الصادرة عن الجسم. السماعة الطبية لها جزآن رئيسيان: الغشاء (للأصوات عالية النبرة) والجرس (للأصوات منخفضة النبرة). عند الاستماع، تأكد من بيئة هادئة ووضع السماعة الطبية مباشرة على الجلد العاري لأفضل نقل للصوت. قارن دائمًا الأصوات على الهياكل الثنائية (مثل الرئة اليسرى مقابل الرئة اليمنى) للكشف عن عدم التماثل.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Use the diaphragm of the stethoscope to listen to high-pitched sounds, such as normal heart sounds, breath sounds, and bowel sounds. Press the diaphragm firmly on the body part being auscultated. Use the bell of the stethoscope to listen for low-pitched sounds, such as abnormal heart sounds and bruits, or murmuring sounds in the heart during auscultation.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        استخدم غشاء السماعة الطبية للاستماع إلى الأصوات عالية النبرة، مثل أصوات القلب الطبيعية وأصوات التنفس وأصوات الأمعاء. اضغط الغشاء بإحكام على جزء الجسم الذي يتم الاستماع إليه. استخدم جرس السماعة الطبية للاستماع إلى الأصوات منخفضة النبرة، مثل أصوات القلب غير الطبيعية والأصوات المميزة، أو الأصوات المموجة في القلب أثناء الاستماع.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Olfaction - الشم</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Olfaction</span> is another skill used during assessment, involving smelling body odors to detect abnormalities in body systems. Certain odors can indicate specific health problems, such as alcohol odor from the mouth indicating alcohol ingestion, or ammonia odor from urine indicating a urinary tract infection.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الشم</span> هي مهارة أخرى تستخدم خلال التقييم، وتتضمن شم روائح الجسم للكشف عن التشوهات في أنظمة الجسم. يمكن أن تشير روائح معينة إلى مشاكل صحية محددة، مثل رائحة الكحول من الفم تشير إلى تناول الكحول، أو رائحة الأمونيا من البول تشير إلى عدوى المسالك البولية.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        A patient with uncontrolled diabetes may have a sweet or fruity odor to their breath due to ketoacidosis. A patient with liver failure might have a musty or sweet odor to their breath known as fetor hepaticus. A patient with poor hygiene might have a bad odor from skin, especially under arms and beneath breasts. Recognizing these odors can provide important clues about the patient's health status.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        قد يكون للمريض المصاب بداء السكري غير المنضبط رائحة حلوة أو فاكهية في أنفاسه بسبب الحماض الكيتوني. قد يكون للمريض المصاب بفشل الكبد رائحة عفنة أو حلوة في أنفاسه تُعرف باسم الرائحة الكبدية. قد يكون للمريض الذي يعاني من سوء النظافة رائحة كريهة من الجلد، خاصة تحت الإبطين وتحت الثديين. يمكن أن يوفر التعرف على هذه الروائح أدلة مهمة عن الحالة الصحية للمريض.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(section3);
+    
+    // Section 4: Laboratory and Diagnostic Data
+    var section4 = document.createElement('div');
+    section4.className = 'numbered-item';
+    section4.innerHTML = `
+        <h2>4. Laboratory and Diagnostic Data - البيانات المختبرية والتشخيصية</h2>
+        
+        <div class="sub-concept">
+            <h3>Importance of Laboratory Data - أهمية البيانات المختبرية</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Results of <span class="highlight highlight-2">laboratory tests</span> can be useful objective data to identify any changes in patient health states. They also help to confirm suspected problems. For example, diabetic patients usually have an elevated blood glucose level. In addition, laboratory data define the effectiveness of nursing and medical interventions and progress toward health restoration.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    نتائج <span class="highlight highlight-2">الاختبارات المعملية</span> يمكن أن تكون بيانات موضوعية مفيدة لتحديد أي تغيرات في الحالات الصحية للمريض. كما أنها تساعد في تأكيد المشاكل المشتبه بها. على سبيل المثال، عادة ما يكون لدى مرضى السكري مستوى مرتفع من جلوكوز الدم. بالإضافة إلى ذلك، تحدد البيانات المعملية فعالية التدخلات التمريضية والطبية والتقدم نحو استعادة الصحة.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Laboratory data provides objective information that complements the subjective information obtained from the patient and the objective data from the physical examination. Think of it as completing a puzzle - the physical examination gives you some pieces, the patient's history gives you others, and laboratory tests provide the missing pieces that help you see the complete picture. These tests can detect problems before they become clinically apparent, allowing for earlier intervention and better outcomes.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        توفر البيانات المعملية معلومات موضوعية تكمل المعلومات الذاتية التي تم الحصول عليها من المريض والبيانات الموضوعية من الفحص الجسدي. فكر فيها كإكمال لغز - الفحص الجسدي يعطيك بعض القطع، وتاريخ المريض يعطيك قطعًا أخرى، والاختبارات المعملية توفر القطع المفقودة التي تساعدك على رؤية الصورة الكاملة. يمكن لهذه الاختبارات اكتشاف المشاكل قبل أن تصبح سريريًا واضحة، مما يسمح بالتدخل المبكر ونتائج أفضل.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        A patient presenting with fatigue and pale skin might have a physical examination that suggests anemia, but a complete blood count (CBC) test is needed to confirm the diagnosis by showing low hemoglobin and hematocrit levels. Similarly, a patient with chest pain might have a normal physical examination, but elevated cardiac enzymes in laboratory tests can confirm a myocardial infarction. These laboratory results guide treatment decisions and help monitor the effectiveness of interventions.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        مريض يعاني من التعب وشحوب الجلد قد يكون لديه فحص جسدي يوحي بفقر الدم، ولكن اختبار تعداد الدم الكامل (CBC) مطلوب لتأكيد التشخيص من خلال إظهار مستويات منخفضة من الهيموجلوبين والهيماتوكريت. وبالمثل، قد يكون لدى مريض يعاني من ألم في الصدر فحص جسدي طبيعي، ولكن إنزيمات القلب المرتفعة في الاختبارات المعملية يمكن أن تؤكد احتشاء عضلة القلب. توجه هذه النتائج المعملية قرارات العلاج وتساعد في مراقبة فعالية التدخلات.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sub-concept">
+            <h3>Diagnostic Tests - الاختبارات التشخيصية</h3>
+            
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Diagnostic tests</span> such as X-rays, CT scans, MRIs, and ultrasounds provide visual information about internal structures that cannot be assessed through physical examination alone. These tests help identify structural abnormalities, masses, fluid collections, and other pathological changes.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    <span class="highlight highlight-2">الاختبارات التشخيصية</span> مثل الأشعة السينية والتصوير المقطعي المحوسب والتصوير بالرنين المغناطيسي والموجات فوق الصوتية توفر معلومات بصرية عن الهياكل الداخلية التي لا يمكن تقييمها من خلال الفحص الجسدي وحده. تساعد هذه الاختبارات في تحديد التشوهات الهيكلية والكتل وتجمعات السوائل والتغيرات المرضية الأخرى.
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When interpreting diagnostic tests, it's important to correlate the findings with the patient's clinical presentation and physical examination findings. No test should be interpreted in isolation. For example, a chest X-ray might show an infiltrate, but the clinical significance depends on the patient's symptoms, physical examination findings, and other laboratory results. Always consider the whole patient, not just the test results.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عند تفسير الاختبارات التشخيصية، من المهم ربط النتائج بالعرض السريري للمريض ونتائج الفحص الجسدي. لا يجب تفسير أي اختبار في عزلة. على سبيل المثال، قد يظهر صورة الصدر بالأشعة السينية تسللًا، ولكن الأهمية السريرية تعتمد على أعراض المريض ونتائج الفحص الجسدي ونتائج المختبر الأخرى. فكر دائمًا في المريض بأكمله، وليس فقط نتائج الاختبار.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(section4);
+}
+
+// Populate Comparisons page
+function populateComparisons() {
+    var container = document.getElementById('comparisons');
+    
+    // Comparison 1: Percussion Sounds
+    var comparison1 = document.createElement('div');
+    comparison1.className = 'numbered-item';
+    comparison1.innerHTML = `
+        <h2>1. Percussion Sounds Comparison - مقارنة أصوات القرع</h2>
+        
+        <div class="comparison-table-3col">
+            <div class="comparison-header">
+                <div class="col-aspect">Sound Type / نوع الصوت</div>
+                <div class="col-item1">Characteristics / الخصائص</div>
+                <div class="col-item2">Clinical Significance / الأهمية السريرية</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Resonance <em>الرنين</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Hollow sound</span> <em>صوت أجوف</em><br>
+                    Heard over part air and part solid tissue <em>يُسمع فوق أنسجة جزئية الهواء وجزئية صلبة</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-2">Normal finding</span></strong>: Over normal lung tissue <em>نتيجة طبيعية</em>: فوق أنسجة الرئة الطبيعية<br>
+                    <span class="highlight highlight-3">Interpretation</span>: Indicates normal air-filled lung tissue <em>التفسير</em>: يشير إلى نسيج رئة طبيعي مملوء بالهواء
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Hyper resonance <em>الرنين الزائد</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Booming sound</span> <em>صوت مدوٍ</em><br>
+                    Heard over mostly air structures <em>يُسمع فوق هياكل هوائية في الغالب</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-4">Abnormal finding</span></strong>: Over lungs with emphysema <em>نتيجة غير طبيعية</em>: فوق الرئتين المصابتين بانتفاخ الرئة<br>
+                    <span class="highlight highlight-3">Interpretation</span>: Indicates trapped air in lungs <em>التفسير</em>: يشير إلى الهواء المحبوس في الرئتين
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Tympany <em>الطنين</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Musical/drum sound</span> <em>صوت موسيقي/طبلي</em><br>
+                    Heard over air-filled structures <em>يُسمع فوق الهياكل المملوءة بالهواء</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-1">Normal finding</span></strong>: Over stomach, puffed-out cheek <em>نتيجة طبيعية</em>: فوق المعدة، الخد المنتفخ<br>
+                    <span class="highlight highlight-3">Interpretation</span>: Indicates gas-filled structures <em>التفسير</em>: يشير إلى هياكل مملوءة بالغاز
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Dullness <em>الخفوت</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Thud sound</span> <em>صوت خافت</em><br>
+                    Heard over mostly solid tissue <em>يُسمع فوق الأنسجة الصلبة في الغالب</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-4">Abnormal finding</span></strong>: Over consolidated lung, enlarged organs <em>نتيجة غير طبيعية</em>: فوق الرئة المتصلبة، الأعضاء المتضخمة<br>
+                    <span class="highlight highlight-3">Interpretation</span>: Indicates dense tissue or fluid <em>التفسير</em>: يشير إلى نسيج كثيف أو سوائل
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Flatness <em>الاستواء</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Extremely dull sound</span> <em>صوت خافت للغاية</em><br>
+                    Heard over very dense tissue <em>يُسمع فوق الأنسجة الكثيفة جدًا</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-1">Normal finding</span></strong>: Over muscle, bone <em>نتيجة طبيعية</em>: فوق العضلات، العظام<br>
+                    <span class="highlight highlight-3">Interpretation</span>: Indicates very dense structures <em>التفسير</em>: يشير إلى هياكل كثيفة جدًا
+                </div>
+            </div>
+        </div>
+        
+        <div class="professor-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Understanding percussion sounds is crucial for physical examination. Think of it as learning to identify different musical instruments by sound - each tissue type produces a characteristic sound when percussed. The key is to compare sounds from different areas and recognize changes from the expected normal. For example, when percussing the lungs, you should hear resonance over most areas, but if you hear dullness in an area where you expect resonance, this suggests consolidation or fluid in that area.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    فهم أصوات القرع أمر بالغ الأهمية للفحص الجسدي. فكر فيه كتعلم تحديد الآلات الموسيقية المختلفة بالصوت - كل نوع من الأنسجة ينتج صوتًا مميزًا عند قرعه. المفتاح هو مقارنة الأصوات من مناطق مختلفة والتعرف على التغيرات عن المتوقع الطبيعي. على سبيل المثال، عند قرع الرئتين، يجب أن تسمع الرنين في معظم المناطق، ولكن إذا سمعت الخفوت في منطقة تتوقع فيها الرنين، فهذا يوحي بالتصلب أو السوائل في تلك المنطقة.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(comparison1);
+    
+    // Comparison 2: Types of Palpation
+    var comparison2 = document.createElement('div');
+    comparison2.className = 'numbered-item';
+    comparison2.innerHTML = `
+        <h2>2. Types of Palpation Comparison - مقارنة أنواع الجس</h2>
+        
+        <div class="comparison-table-3col">
+            <div class="comparison-header">
+                <div class="col-aspect">Type of Palpation / نوع الجس</div>
+                <div class="col-item1">Technique / التقنية</div>
+                <div class="col-item2">Applications / التطبيقات</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Light Palpation <em>الجس الخفيف</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Gentle pressure</span> <em>ضغط لطيف</em><br>
+                    Using fingertips with minimal pressure <em>باستخدام أطراف الأصابع بضغط بسيط</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Feel for pulses, check muscle tone, assess tenderness, surface skin texture, temperature and moisture <em>الاستخدامات</em>: الشعور بالنبض، وفحص نغمة العضلات، وتقييم الألم، وملمس سطح الجلد، ودرجة الحرارة والرطوبة
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Moderate Palpation <em>الجس المعتدل</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Depress 1-2 cm</span> <em>ضغط 1-2 سم</em><br>
+                    Using fingertips with moderate pressure <em>باستخدام أطراف الأصابع بضغط معتدل</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Palpate body organs and masses, note size, consistency and mobility <em>الاستخدامات</em>: جس أعضاء الجسم والكتل، مع ملاحظة الحجم والاتساق والحركة
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Deep Palpation <em>الجس العميق</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Depress 2.5-5 cm</span> <em>ضغط 2.5-5 سم</em><br>
+                    Using fingertips with firm pressure <em>باستخدام أطراف الأصابع بضغط قوي</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Identify abdominal organs or structures covered by thick muscles and abdominal masses <em>الاستخدامات</em>: تحديد أعضاء البطن أو الهياكل المغطاة بالعضلات السميكة وكتل البطن
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Bimanual Palpation <em>الجس ثنائي اليد</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Two hands</span> <em>يدان</em><br>
+                    One hand applies pressure while the other feels <em>تطبق يد واحدة الضغط بينما تشعر الأخرى</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Examine uterus, breast, gallbladder, and other organs that require stabilization <em>الاستخدامات</em>: فحص الرحم والثدي والمرارة والأعضاء الأخرى التي تتطلب التثبيت
+                </div>
+            </div>
+        </div>
+        
+        <div class="practical-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    When examining the abdomen, a nurse would start with light palpation to assess surface characteristics and tenderness, then proceed to moderate palpation to feel for organs and masses, and finally deep palpation to identify deeper structures. For specific organs like the uterus or gallbladder, bimanual palpation might be used, with one hand applying pressure while the other feels the structure. This systematic approach ensures thorough assessment while minimizing patient discomfort.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    عند فحص البطن، يبدأ الممرض بالجس الخفيف لتقييم الخصائص السطحية والألم، ثم ينتقل إلى الجس المعتدل للشعور بالأعضاء والكتل، وأخيرًا الجس العميق لتحديد الهياكل الأعمق. لأعضاء محددة مثل الرحم أو المرارة، يمكن استخدام الجس ثنائي اليد، حيث تطبق يد واحدة الضغط بينما تشعر الأخرى بالهيكل. يضمن هذا النهج المنهجي تقييمًا شاملاً مع تقليل إزعاج المريض.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(comparison2);
+    
+    // Comparison 3: Stethoscope Parts
+    var comparison3 = document.createElement('div');
+    comparison3.className = 'numbered-item';
+    comparison3.innerHTML = `
+        <h2>3. Stethoscope Parts Comparison - مقارنة أجزاء السماعة الطبية</h2>
+        
+        <div class="comparison-table-3col">
+            <div class="comparison-header">
+                <div class="col-aspect">Stethoscope Part / جزء السماعة الطبية</div>
+                <div class="col-item1">Characteristics / الخصائص</div>
+                <div class="col-item2">Applications / التطبيقات</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Diaphragm <em>غشاء السماعة الطبية</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Flat, circular surface</span> <em>سطح دائري مسطح</em><br>
+                    Larger than the bell <em>أكبر من الجرس</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Listen to high-pitched sounds such as normal heart sounds, breath sounds, bowel sounds <em>الاستخدامات</em>: الاستماع إلى الأصوات عالية النبرة مثل أصوات القلب الطبيعية وأصوات التنفس وأصوات الأمعاء<br>
+                    <span class="highlight highlight-1">Technique</span>: Press firmly on the body part <em>التقنية</em>: اضغط بإحكام على جزء الجسم
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Bell <em>جرس السماعة الطبية</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Cup-shaped, hollow</span> <em>شكل كوب مجوف</em><br>
+                    Smaller than the diaphragm <em>أصغر من الغشاء</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Uses</span></strong>: Listen to low-pitched sounds such as abnormal heart sounds, bruits, murmurs <em>الاستخدامات</em>: الاستماع إلى الأصوات منخفضة النبرة مثل أصوات القلب غير الطبيعية والأصوات المميزة واللغط<br>
+                    <span class="highlight highlight-1">Technique</span>: Place lightly on the body part <em>التقنية</em>: ضع بشكل خفيف على جزء الجسم
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Earpieces <em>سماعات الأذن</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Angled to fit ear canal</span> <em>مائلة لتناسب قناة الأذن</em><br>
+                    Should create a seal <em>يجب أن تخلق إحكامًا</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Function</span></strong>: Transmit sound from the chest piece to the examiner's ears <em>الوظيفة</em>: نقل الصوت من قطعة الصدر إلى أذني الفاحص<br>
+                    <span class="highlight highlight-1">Technique</span>: Point toward the nose <em>التقنية</em>: وجه نحو الأنف
+                </div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="col-aspect">
+                    Tubing <em>أنابيب السماعة الطبية</em>
+                </div>
+                <div class="col-item1">
+                    <span class="highlight highlight-2">Flexible, hollow tubes</span> <em>أنابيب مجوفة مرنة</em><br>
+                    Usually 22-27 inches long <em>عادة 22-27 بوصة طويلة</em>
+                </div>
+                <div class="col-item2">
+                    <strong><span class="highlight highlight-3">Function</span></strong>: Transmit sound from the chest piece to the earpieces <em>الوظيفة</em>: نقل الصوت من قطعة الصدر إلى سماعات الأذن<br>
+                    <span class="highlight highlight-1">Care</span>: Keep clean and replace if cracked <em>العناية</em>: حافظ على نظافتها واستبدلها إذا تشققت
+                </div>
+            </div>
+        </div>
+        
+        <div class="doctor-note">
+            <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Proper use of the stethoscope is essential for accurate auscultation. Ensure the earpieces are positioned correctly (pointing toward your nose) to create a proper seal in your ear canals. Hold the chest piece firmly against the patient's skin with minimal pressure to avoid muffling sounds. In a noisy environment, you may need to apply slightly more pressure. Always clean the stethoscope between patients to prevent cross-contamination.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    الاستخدام الصحيح للسماعة الطبية ضروري للاستماع الدقيق. تأكد من وضع سماعات الأذن بشكل صحيح (مواجهة لأنفك) لإنشاء إحكام مناسب في قنوات الأذن. أمسك قطعة الصدر بإحكام ضد جلد المريض بضغط بسيط لتجنب خنق الأصوات. في بيئة صاخبة، قد تحتاج إلى تطبيق ضغط أكبر قليلاً. نظف دائمًا السماعة الطبية بين المرضى لمنع التلوث المتبادل.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(comparison3);
+}
+
+// Populate Important Numbers page
+function populateImportantNumbers() {
+    var container = document.getElementById('important-numbers');
+    
+    // Number 1: Light Palpation Depth
+    var number1 = document.createElement('div');
+    number1.className = 'number-slide';
+    number1.innerHTML = `
+        <div class="number-highlight">1-2 cm</div>
+        <div class="number-title">Light Palpation Depth - عمق الجس الخفيف</div>
+        <div class="number-description">The depth of depression for light palpation technique / عمق الضغط لتقنية الجس الخفيف</div>
+        <div class="number-explanation">
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Light palpation</span> involves depressing the skin surface from <span class="highlight highlight-1">1-2 cm</span>. This technique is used to feel for pulses, check muscle tone, assess for tenderness, surface skin texture, temperature and moisture. It's the first step in abdominal examination and is performed before deeper palpation to avoid causing pain or missing superficial abnormalities.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    يتضمن <span class="highlight highlight-2">الجس الخفيف</span> ضغط سطح الجلد من <span class="highlight highlight-1">1-2 سم</span>. تُستخدم هذه التقنية للشعور بالنبض، وفحص نغمة العضلات، وتقييم الألم، وملمس سطح الجلد، ودرجة الحرارة والرطوبة. إنها الخطوة الأولى في فحص البطن وتُجرى قبل الجس الأعمق لتجنب إحداث الألم أو تفويت التشوهات السطحية.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        When examining a patient with abdominal pain, a nurse would start with light palpation using the fingertips with a depression of 1-2 cm to assess for tenderness and guarding before proceeding to deeper palpation. This approach helps identify areas of tenderness that require more careful examination and prevents the patient from tensing their abdominal muscles, which would make deeper palpation less effective.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عند فحص مريض يعاني من آلام في البطن، يبدأ الممرض بالجس الخفيف باستخدام أطراف الأصابع مع انخفاض 1-2 سم لتقييم الألم والحماية قبل الانتقال إلى الجس الأعمق. يساعد هذا النهج في تحديد مناطق الألم التي تتطلب فحصًا أكثر دقة ويمنع المريض من شد عضلات البطن، مما يجعل الجس الأعمق أقل فعالية.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(number1);
+    
+    // Number 2: Moderate Palpation Depth
+    var number2 = document.createElement('div');
+    number2.className = 'number-slide';
+    number2.innerHTML = `
+        <div class="number-highlight">1-2 cm</div>
+        <div class="number-title">Moderate Palpation Depth - عمق الجس المعتدل</div>
+        <div class="number-description">The depth of depression for moderate palpation technique / عمق الضغط لتقنية الجس المعتدل</div>
+        <div class="number-explanation">
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Moderate palpation</span> involves depressing the skin surface from <span class="highlight highlight-1">1-2 cm</span>. This technique is used to palpate body organs and masses, noting size, consistency and mobility of the structure. It's performed after light palpation and allows the examiner to feel structures that are slightly deeper than those assessed with light palpation.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    يتضمن <span class="highlight highlight-2">الجس المعتدل</span> ضغط سطح الجلد من <span class="highlight highlight-1">1-2 سم</span>. تُستخدم هذه التقنية لجس أعضاء الجسم والكتل، مع ملاحظة الحجم والاتساق وحركة الهيكل. يُجرى بعد الجس الخفيف ويسمح للفاحص بالشعور بالهياكل التي تكون أعمق قليلاً من تلك التي تم تقييمها بالجس الخفيف.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        During abdominal examination, a nurse would use moderate palpation to assess the size and consistency of organs like the liver and spleen. By depressing the abdomen 1-2 cm, the nurse can feel the edge of the liver and determine if it's enlarged or tender. This technique is also useful for identifying masses that are not palpable with light palpation but don't require the pressure of deep palpation.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        أثناء فحص البطن، يستخدم الممرض الجس المعتدل لتقييم حجم واتساق أعضاء مثل الكبد والطحال. من خلال ضغط البطن 1-2 سم، يمكن للممرض الشعور بحافة الكبد وتحديد ما إذا كانت متضخمة أو مؤلمة. هذه التقنية مفيدة أيضًا لتحديد الكتل التي لا يمكن جسها بالجس الخفيف ولكنها لا تتطلب ضغط الجس العميق.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(number2);
+    
+    // Number 3: Deep Palpation Depth
+    var number3 = document.createElement('div');
+    number3.className = 'number-slide';
+    number3.innerHTML = `
+        <div class="number-highlight">2.5-5 cm</div>
+        <div class="number-title">Deep Palpation Depth - عمق الجس العميق</div>
+        <div class="number-description">The depth of depression for deep palpation technique / عمق الضغط لتقنية الجس العميق</div>
+        <div class="number-explanation">
+            <div class="dual-text-row">
+                <div class="english-side">
+                    <span class="highlight highlight-2">Deep palpation</span> involves surface depression between <span class="highlight highlight-1">2.5-5 cm</span>. This technique is used to identify abdominal organs or structures that are covered by thick muscles and abdominal masses. It's the most invasive palpation technique and should only be performed after light and moderate palpation have been completed.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    يتضمن <span class="highlight highlight-2">الجس العميق</span> انخفاض السطح بين <span class="highlight highlight-1">2.5-5 سم</span>. تُستخدم هذه التقنية لتحديد أعضاء البطن أو الهياكل المغطاة بالعضلات السميكة وكتل البطن. إنها تقنية الجس الأكثر توغلاً ويجب إجراؤها فقط بعد إكمال الجس الخفيف والمعتدل.
+                </div>
+            </div>
+            
+            <div class="doctor-note">
+                <h4>🩺 Doctor's Note - ملاحظة الطبيب</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        Deep palpation should be performed with caution, especially in patients with abdominal pain or suspected abdominal pathology. Always ask the patient to take a deep breath and exhale slowly while performing deep palpation to help relax the abdominal muscles. Never perform deep palpation over areas of known tenderness, masses, or organ transplants. This technique requires significant practice to perform correctly and interpret findings accurately.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        يجب إجراء الجس العميق بحذر، خاصة في المرضى الذين يعانون من آلام في البطن أو يشتبه في وجود أمراض بطنية. اطلب دائمًا من المريض أن يأخذ نفسًا عميقًا ويزفر ببطء أثناء إجراء الجس العميق للمساعدة على استرخاء عضلات البطن. لا تقم أبدًا بالجس العميق فوق مناطق الألم أو الكتل أو زراعة الأعضاء المعروفة. تتطلب هذه التقنية ممارسة كبيرة للأداء الصحيح وتفسير النتائج بدقة.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(number3);
+    
+    // Number 4: Temperature and Pulse Relationship
+    var number4 = document.createElement('div');
+    number4.className = 'number-slide';
+    number4.innerHTML = `
+        <div class="number-highlight">10 bpm</div>
+        <div class="number-title">Temperature-Pulse Relationship - علاقة درجة الحرارة بالنبض</div>
+        <div class="number-description">Increase in pulse rate for each degree of temperature increase / الزيادة في معدل النبض لكل درجة زيادة في درجة الحرارة</div>
+        <div class="number-explanation">
+            <div class="dual-text-row">
+                <div class="english-side">
+                    For each degree of temperature increase (in Fahrenheit), there is typically an increase in pulse rate of approximately <span class="highlight highlight-1">10 beats per minute (bpm)</span>. This relationship is an important physiological response that healthcare providers monitor closely. It's known as <span class="highlight highlight-2">pulse-temperature dissociation</span> when this relationship doesn't hold true, which can indicate certain medical conditions.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    لكل درجة زيادة في درجة الحرارة (بفهرنهايت)، يكون هناك عادة زيادة في معدل النبض بحوالي <span class="highlight highlight-1">10 نبضة في الدقيقة (bpm)</span>. هذه العلاقة هي استجابة فسيولوجية مهمة يراقبها مقدمو الرعاية الصحية عن كثب. يُعرف باسم <span class="highlight highlight-2">انفصال النبض عن درجة الحرارة</span> عندما لا تكون هذه العلاقة صحيحة، مما يمكن أن يشير إلى حالات طبية معينة.
+                </div>
+            </div>
+            
+            <div class="practical-example">
+                <h4>🏥 Practical Example - مثال عملي</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        A patient with a fever of 102°F (38.9°C) would be expected to have a pulse rate approximately 20 bpm higher than their baseline (assuming a normal temperature of 98.6°F or 37°C). If the patient's pulse rate is significantly lower or higher than expected, this could indicate a specific condition. For example, relative bradycardia (slower than expected pulse rate) in the presence of fever might suggest certain infections like typhoid fever or legionellosis.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        من المتوقع أن يكون لدى مريض يعاني من حمى 102 درجة فهرنهايت (38.9 درجة مئوية) معدل نبض أعلى بحوالي 20 نبضة في الدقيقة من خطه الأساسي (بافتراض درجة حرارة طبيعية 98.6 درجة فهرنهايت أو 37 درجة مئوية). إذا كان معدل نبض المريض أقل أو أعلى بشكل كبير من المتوقع، فقد يشير هذا إلى حالة معينة. على سبيل المثال، بطء القلب النسبي (معدل نبض أبطأ من المتوقع) في وجود الحمى قد يوحي بعدوى معينة مثل حمى التيفويد أو داء Legionella.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(number4);
+    
+    // Number 5: Percussion Taps
+    var number5 = document.createElement('div');
+    number5.className = 'number-slide';
+    number5.innerHTML = `
+        <div class="number-highlight">1-3</div>
+        <div class="number-title">Percussion Taps - نقاط القرع</div>
+        <div class="number-description">Number of taps delivered during percussion technique / عدد النقرات المقدمة أثناء تقنية القرع</div>
+        <div class="number-explanation">
+            <div class="dual-text-row">
+                <div class="english-side">
+                    During <span class="highlight highlight-2">percussion</span>, the examiner delivers <span class="highlight highlight-1">1-3 taps</span> in each location before moving to another area. This technique allows for consistent sound production and interpretation. The taps should be quick and sharp, using the tip of the middle finger of the dominant hand to strike the middle finger of the non-dominant hand placed on the patient's body.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    أثناء <span class="highlight highlight-2">القرع</span>، يقدم الفاحص <span class="highlight highlight-1">1-3 نقرة</span> في كل موقع قبل الانتقال إلى منطقة أخرى. تسمح هذه التقنية بإنتاج صوت متسق وتفسيره. يجب أن تكون النقرات سريعة وحادة، باستخدام طرف الإصبع الأوسط من اليد المهيمنة لضرب الإصبع الأوسط من اليد غير المهيمنة الموضوعة على جسم المريض.
+                </div>
+            </div>
+            
+            <div class="professor-explanation">
+                <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+                <div class="dual-text-row">
+                    <div class="english-side">
+                        The number of taps in percussion is important for consistency and accuracy. Too few taps might not produce a clear sound, while too many can confuse the interpretation. The key is to develop a consistent technique that produces reliable sounds. Remember that percussion requires practice to master - the sound produced depends not just on the number of taps but also on the force, angle, and speed of the striking finger.
+                    </div>
+                    <div class="arrow-separator"></div>
+                    <div class="arabic-side">
+                        عدد النقرات في القرع مهم لتحقيق الاتساق والدقة. النقرات القليلة جدًا قد لا تنتج صوتًا واضحًا، بينما النقرات الكثيرة جدًا يمكن أن تربك التفسير. المفتاح هو تطوير تقنية متسقة تنتج أصواتًا موثوقة. تذكر أن القرع يتطلب الممارسة لإتقانه - الصوت المنتج يعتمد ليس فقط على عدد النقرات ولكن أيضًا على القوة والزاوية وسرعة الإصبع الضارب.
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(number5);
+}
+
+// Populate Final Review page
+function populateFinalReview() {
+    var container = document.getElementById('final-review');
+    
+    // Review 1: Physical Examination Definition
+    var review1 = document.createElement('div');
+    review1.className = 'review-slide';
+    review1.innerHTML = `
+        <h3 class="review-title">Physical Examination Definition - تعريف الفحص الجسدي</h3>
+        <div class="review-content">
+            <div class="review-english">
+                <span class="highlight highlight-2">Physical examination</span> is a <span class="highlight highlight-1">systematic approach</span> of collecting <span class="highlight highlight-3">objective data</span> about health status through detailed evaluation of patient's body structures, organs, or systems using examiner's senses (visual, tactile, olfactory and auditory). It involves four main components: <span class="highlight highlight-4">General Survey</span>, <span class="highlight highlight-4">Vital Signs Measurement</span>, <span class="highlight highlight-4">Height and Weight Measurement</span>, and <span class="highlight highlight-4">Body System Examination</span>. The examination uses four main techniques: <span class="highlight highlight-5">Inspection</span>, <span class="highlight highlight-5">Palpation</span>, <span class="highlight highlight-5">Percussion</span>, and <span class="highlight highlight-5">Auscultation</span>.
+            </div>
+            <div class="review-arabic">
+                <span class="highlight highlight-2">الفحص الجسدي</span> هو <span class="highlight highlight-1">نهج منهجي</span> لجمع <span class="highlight highlight-3">البيانات الموضوعية</span> عن الحالة الصحية من خلال التقييم المفصل لهياكل جسم المريض وأعضائه أو أنظمته باستخدام حواس الفاحص (البصرية واللمسية والشمية والسمعية). يتضمن أربعة مكونات رئيسية: <span class="highlight highlight-4">المسح العام</span>، و<span class="highlight highlight-4">قياس العلامات الحيوية</span>، و<span class="highlight highlight-4">قياس الطول والوزن</span>، و<span class="highlight highlight-4">فحص أجهزة الجسم</span>. يستخدم الفحص أربع تقنيات رئيسية: <span class="highlight highlight-5">الفحص البصري</span>، و<span class="highlight highlight-5">الجس</span>، و<span class="highlight highlight-5">القرع</span>، و<span class="highlight highlight-5">الاستماع</span>.
+            </div>
+        </div>
+        
+        <div class="review-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Physical examination is the cornerstone of clinical assessment. It's a systematic process that allows healthcare providers to gather objective data about a patient's health status. The key word here is "systematic" - meaning we follow a specific order and method to ensure we don't miss anything important. The four techniques of examination (inspection, palpation, percussion, and auscultation) are used in a specific order for each body system, though this order may vary depending on the specific area being examined.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    الفحص الجسدي هو حجر الزاوية في التقييم السريري. إنها عملية منهجية تسمح لمقدمي الرعاية الصحية بجمع بيانات موضوعية عن الحالة الصحية للمريض. الكلمة الرئيسية هنا هي "منهجي" - مما يعني أننا نتبع ترتيبًا وطريقة محددين لضمان عدم تفويت أي شيء مهم. تستخدم تقنيات الفحص الأربع (الفحص البصري، والجس، والقرع، والاستماع) بترتيب محدد لكل جهاز في الجسم، على الرغم من أن هذا الترتيب قد يختلف اعتمادًا على المنطقة المحددة التي يتم فحصها.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    When examining a patient with chest pain, a nurse would start with inspection (observing breathing pattern, chest movement, color), then palpation (feeling for tenderness, thrills), followed by percussion (assessing lung fields), and finally auscultation (listening to heart and lung sounds). This systematic approach ensures that all aspects of the cardiovascular and respiratory systems are assessed thoroughly, helping to identify the potential cause of the chest pain.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    عند فحص مريض يعاني من ألم في الصدر، يبدأ الممرض بالفحص البصري (ملاحظة نمط التنفس وحركة الصدر واللون)، ثم الجس (الشعور بالألم والاهتزازات)، يليه القرع (تقييم حقول الرئة)، وأخيرًا الاستماع (الاستماع إلى أصوات القلب والرئة). يضمن هذا النهج المنهجي تقييم جميع جوانب الأجهزة القلبية الوعائية والتنفسية بشكل شامل، مما يساعد في تحديد السبب المحتمل لألم الصدر.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-exam-question">
+            <h4>📝 Exam Question - سؤال الامتحان</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse is performing a physical examination on a patient with abdominal pain. Which technique should the nurse perform first?<br><br>
+                    A) Palpation<br>
+                    B) Percussion<br>
+                    C) Inspection<br>
+                    D) Auscultation<br><br>
+                    <strong>Answer: C) Inspection</strong> - Inspection should always be performed first in physical examination as it's the least invasive and provides initial information before proceeding to more invasive techniques.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    ممرض يؤدي فحصًا جسديًا لمريض يعاني من آلام في البطن. أي تقنية يجب على الممرض إجراؤها أولاً؟<br><br>
+                    أ) الجس<br>
+                    ب) القرع<br>
+                    ج) الفحص البصري<br>
+                    د) الاستماع<br><br>
+                    <strong>الإجابة: ج) الفحص البصري</strong> - يجب دائمًا إجراء الفحص البصري أولاً في الفحص الجسدي لأنه الأقل توغلاً ويوفر معلومات أولية قبل الانتقال إلى التقنيات الأكثر توغلاً.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(review1);
+    
+    // Review 2: Palpation Techniques
+    var review2 = document.createElement('div');
+    review2.className = 'review-slide';
+    review2.innerHTML = `
+        <h3 class="review-title">Palpation Techniques - تقنيات الجس</h3>
+        <div class="review-content">
+            <div class="review-english">
+                <span class="highlight highlight-2">Palpation</span> is assessing the characteristics of an organ or body part by touching and feeling it with hands or fingertips. There are four main types of palpation: <span class="highlight highlight-1">Light palpation</span> (depressing skin 1-2 cm to assess surface characteristics), <span class="highlight highlight-1">Moderate palpation</span> (depressing skin 1-2 cm to assess organs and masses), <span class="highlight highlight-1">Deep palpation</span> (depressing skin 2.5-5 cm to assess deeper structures), and <span class="highlight highlight-1">Bimanual palpation</span> (using two hands to assess certain organs). Different parts of the hand are used for different sensations: fingertips for fine details, palm for vibration, and back of hand for temperature.
+            </div>
+            <div class="review-arabic">
+                <span class="highlight highlight-2">الجس</span> هو تقييم خصائص عضو أو جزء من الجسم عن طريق لمسه والشعور به باليدين أو أطراف الأصابع. هناك أربعة أنواع رئيسية من الجس: <span class="highlight highlight-1">الجس الخفيف</span> (ضغط الجلد 1-2 سم لتقييم الخصائص السطحية)، و<span class="highlight highlight-1">الجس المعتدل</span> (ضغط الجلد 1-2 سم لتقييم الأعضاء والكتل)، و<span class="highlight highlight-1">الجس العميق</span> (ضغط الجلد 2.5-5 سم لتقييم الهياكل الأعمق)، و<span class="highlight highlight-1">الجس ثنائي اليد</span> (باستخدام يدين لتقييم أعضاء معينة). تُستخدم أجزاء مختلفة من اليد لإحساسات مختلفة: أطراف الأصابع للتفاصيل الدقيقة، وراحة اليد للاهتزاز، وظهر اليد لدرجة الحرارة.
+            </div>
+        </div>
+        
+        <div class="review-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Palpation is a fundamental skill in physical examination that requires both knowledge and practice. The key principles of palpation include: starting with light palpation before proceeding to deeper palpation, palpating tender areas last to minimize patient discomfort, ensuring the patient is relaxed (ask them to breathe deeply), and using appropriate parts of the hand for different sensations. Remember that palpation provides information about texture, temperature, moisture, motion, and consistency of structures that cannot be obtained through other examination techniques.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    الجس مهارة أساسية في الفحص الجسدي تتطلب المعرفة والممارسة. تشمل المبادئ الأساسية للجس: البدء بالجس الخفيف قبل الانتقال إلى الجس الأعمق، وجس المناطق المؤلمة في النهاية لتقليل إزعاج المريض، وضمان استرخاء المريض (اطلب منه أن يتنفس بعمق)، واستخدام أجزاء مناسبة من اليد لإحساسات مختلفة. تذكر أن الجس يوفر معلومات عن الملمس ودرجة الحرارة والرطوبة والحركة واتساق الهياكل التي لا يمكن الحصول عليها من خلال تقنيات الفحص الأخرى.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    When examining the abdomen, a nurse would start with light palpation using the fingertips to assess surface characteristics and tenderness. Then they would proceed to moderate palpation to feel for organs like the liver and spleen. If needed, deep palpation might be used to identify deeper structures. For examining the uterus or gallbladder, bimanual palpation would be appropriate, with one hand applying pressure while the other feels the structure. Throughout the process, the nurse would observe the patient's facial expressions for signs of discomfort.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    عند فحص البطن، يبدأ الممرض بالجس الخفيف باستخدام أطراف الأصابع لتقييم الخصائص السطحية والألم. ثم ينتقل إلى الجس المعتدل للشعور بأعضاء مثل الكبد والطحال. إذا لزم الأمر، يمكن استخدام الجس العميق لتحديد الهياكل الأعمق. لفحص الرحم أو المرارة، يكون الجس ثنائي اليد مناسبًا، حيث تطبق يد واحدة الضغط بينما تشعر الأخرى بالهيكل. طوال العملية، يراقب الممرض تعابير وجه المريض بحثًا عن علامات الانزعاج.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-exam-question">
+            <h4>📝 Exam Question - سؤال الامتحان</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse is preparing to perform deep palpation on a patient's abdomen. Which action should the nurse take first?<br><br>
+                    A) Ask the patient to take a deep breath and hold it<br>
+                    B) Depress the abdomen 2.5-5 cm with the fingertips<br>
+                    C) Perform light palpation first<br>
+                    D) Position the patient in a supine position with knees flexed<br><br>
+                    <strong>Answer: C) Perform light palpation first</strong> - Light palpation should always be performed before deep palpation to assess for tenderness and to help the patient become accustomed to being touched before proceeding to the more invasive deep palpation.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    ممرض يستعد لإجراء جس عميق على بطن المريض. أي إجراء يجب على الممرض اتخاذه أولاً؟<br><br>
+                    أ) اطلب من المريض أن يأخذ نفسًا عميقًا ويحبسه<br>
+                    ب) اضغط على البطن 2.5-5 سم بأطراف الأصابع<br>
+                    ج) قم بالجس الخفيف أولاً<br>
+                    د) ضع المريض في وضعية الاستلقاء على الظهر مع ثني الركبتين<br><br>
+                    <strong>الإجابة: ج) قم بالجس الخفيف أولاً</strong> - يجب دائمًا إجراء الجس الخفيف قبل الجس العميق لتقييم الألم ومساعدة المريض على الاعتياد على اللمس قبل الانتقال إلى الجس العميق الأكثر توغلاً.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(review2);
+    
+    // Review 3: Percussion Sounds
+    var review3 = document.createElement('div');
+    review3.className = 'review-slide';
+    review3.innerHTML = `
+        <h3 class="review-title">Percussion Sounds - أصوات القرع</h3>
+        <div class="review-content">
+            <div class="review-english">
+                <span class="highlight highlight-2">Percussion</span> produces five main sounds that provide information about underlying structures: <span class="highlight highlight-1">Resonance</span> (hollow sound over normal lung), <span class="highlight highlight-1">Hyper resonance</span> (booming sound over lungs with emphysema), <span class="highlight highlight-1">Tympany</span> (musical/drum sound over air-filled structures like stomach), <span class="highlight highlight-1">Dullness</span> (thud sound over dense structures like liver), and <span class="highlight highlight-1">Flatness</span> (extremely dull sound over very dense tissue like muscle or bone). The technique involves placing one finger firmly on the surface and striking it with the other finger, delivering 1-3 taps in each location.
+            </div>
+            <div class="review-arabic">
+                <span class="highlight highlight-2">القرع</span> ينتج خمسة أصوات رئيسية توفر معلومات عن الهياكل الأساسية: <span class="highlight highlight-1">الرنين</span> (صوت أجوف فوق الرئة الطبيعية)، و<span class="highlight highlight-1">الرنين الزائد</span> (صوت مدوٍ فوق الرئتين المصابتين بانتفاخ الرئة)، و<span class="highlight highlight-1">الطنين</span> (صوت موسيقي/طبلي فوق الهياكل المملوءة بالهواء مثل المعدة)، و<span class="highlight highlight-1">الخفوت</span> (صوت خافت فوق الهياكل الكثيفة مثل الكبد)، و<span class="highlight highlight-1">الاستواء</span> (صوت خافت للغاية فوق الأنسجة الكثيفة جدًا مثل العضلات أو العظام). تتضمن التقنية وضع إصبع واحد بإحكام على السطح وضربه بالإصبع الآخر، مع تسليم 1-3 نقرة في كل موقع.
+            </div>
+        </div>
+        
+        <div class="review-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Percussion is like tapping on different surfaces to determine what's underneath - just as tapping on a wall sounds different from tapping on a wooden door, different tissues in the body produce different sounds when percussed. The key to effective percussion is developing a consistent technique and learning to recognize the different sounds. Always compare sounds from bilateral structures (e.g., left lung vs. right lung) to detect asymmetry. Remember that percussion requires practice to master - the sound produced depends on the force, angle, and speed of the striking finger, as well as the underlying tissue.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    القرع يشبه النقر على أسطح مختلفة لتحديد ما هو تحتها - تمامًا كما يختلف صوت النقر على الحائط عن صوت النقر على باب خشبي، تنتج الأنسجة المختلفة في الجسم أصواتًا مختلفة عند قرعها. مفتاح القرع الفعال هو تطوير تقنية متسقة والتعرف على الأصوات المختلفة. قارن دائمًا الأصوات من الهياكل الثنائية (مثل الرئة اليسرى مقابل الرئة اليمنى) للكشف عن عدم التماثل. تذكر أن القرع يتطلب الممارسة لإتقانه - الصوت المنتج يعتمد على قوة وزاوية وسرعة الإصبع الضارب، بالإضافة إلى النسيج الأساسي.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    When examining a patient with suspected pleural effusion, a nurse would percuss the chest in a systematic pattern, moving from areas of resonance (normal lung tissue) toward the base of the lungs where dullness might be present. The change from resonance to dullness helps identify the level of fluid in the pleural space. Similarly, when examining a patient with suspected liver enlargement, the nurse would percuss the abdomen to determine the size of the liver by identifying where the sound changes from tympany (over the bowel) to dullness (over the liver).
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    عند فحص مريض يشتبه في إصابته بانصباب جنبي، يقوم الممرض بقرع الصدر بنمط منهجي، منتقلًا من مناطق الرنين (أنسجة الرئة الطبيعية) نحو قاعدة الرئتين حيث قد يكون الخفوت موجودًا. يساعد التغير من الرنين إلى الخفوت في تحديد مستوى السوائل في الفراغ الجنبي. وبالمثل، عند فحص مريض يشتبه في تضخم الكبد، يقوم الممرض بقرع البطن لتحديد حجم الكبد عن طريق تحديد المكان الذي يتغير فيه الصوت من الطنين (فوق الأمعاء) إلى الخفوت (فوق الكبد).
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-exam-question">
+            <h4>📝 Exam Question - سؤال الامتحان</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse is percussing a patient's abdomen and hears a drum-like sound over the stomach area. What type of percussion sound is the nurse hearing?<br><br>
+                    A) Resonance<br>
+                    B) Hyper resonance<br>
+                    C) Tympany<br>
+                    D) Dullness<br><br>
+                    <strong>Answer: C) Tympany</strong> - Tympany is a musical or drum-like sound heard over air-filled structures such as the stomach. It's a normal finding when percussing over the stomach area.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    ممرض يقرع بطن المريض ويسمع صوتًا طبليًا فوق منطقة المعدة. ما نوع صوت القرع الذي يسمعه الممرض؟<br><br>
+                    أ) الرنين<br>
+                    ب) الرنين الزائد<br>
+                    ج) الطنين<br>
+                    د) الخفوت<br><br>
+                    <strong>الإجابة: ج) الطنين</strong> - الطنين هو صوت موسيقي أو طبلي يُسمع فوق الهياكل المملوءة بالهواء مثل المعدة. إنه نتيجة طبيعية عند القرع فوق منطقة المعدة.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(review3);
+    
+    // Review 4: Auscultation
+    var review4 = document.createElement('div');
+    review4.className = 'review-slide';
+    review4.innerHTML = `
+        <h3 class="review-title">Auscultation - الاستماع</h3>
+        <div class="review-content">
+            <div class="review-english">
+                <span class="highlight highlight-2">Auscultation</span> is listening with a stethoscope to sounds produced by organs such as the heart, lungs, blood vessels, and intestines. The stethoscope has two main parts: the <span class="highlight highlight-1">diaphragm</span> (for high-pitched sounds) and the <span class="highlight highlight-1">bell</span> (for low-pitched sounds). When auscultating, ensure a quiet environment and place the stethoscope directly on bare skin for best sound transmission. Always compare sounds on bilateral structures to detect asymmetry. Auscultation is used to detect the presence of normal and abnormal sounds and to assess them in terms of loudness, pitch, quality, frequency, and duration.
+            </div>
+            <div class="review-arabic">
+                <span class="highlight highlight-2">الاستماع</span> هو الاستماع باستخدام السماعة الطبية للأصوات الصادرة عن الأعضاء مثل القلب والرئتين والأوعية الدموية والأمعاء. السماعة الطبية لها جزآن رئيسيان: <span class="highlight highlight-1">الغشاء</span> (للأصوات عالية النبرة) و<span class="highlight highlight-1">الجرس</span> (للأصوات منخفضة النبرة). عند الاستماع، تأكد من بيئة هادئة ووضع السماعة الطبية مباشرة على الجلد العاري لأفضل نقل للصوت. قارن دائمًا الأصوات على الهياكل الثنائية للكشف عن عدم التماثل. يُستخدم الاستماع للكشف عن وجود الأصوات الطبيعية وغير الطبيعية وتقييمها من حيث الشدة والطبقة والجودة والتكرار والمدة.
+            </div>
+        </div>
+        
+        <div class="review-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Auscultation is a skill that requires both knowledge of normal sounds and practice to recognize abnormalities. The key to effective auscultation is using the appropriate part of the stethoscope for the type of sound you're listening to: the diaphragm for high-pitched sounds (like normal breath sounds) and the bell for low-pitched sounds (like heart murmurs). Always ensure a quiet environment and ask the patient to breathe normally unless instructed otherwise. Remember that auscultation should be performed after inspection and palpation (except for abdominal examination, where auscultation is performed before palpation and percussion to avoid altering bowel sounds).
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    الاستماع مهارة تتطلب معرفة بالأصوات الطبيعية والممارسة للتعرف على التشوهات. مفتاح الاستماع الفعال هو استخدام الجزء المناسب من السماعة الطبية لنوع الصوت الذي تستمع إليه: الغشاء للأصوات عالية النبرة (مثل أصوات التنفس الطبيعية) والجرس للأصوات منخفضة النبرة (مثل لغط القلب). تأكد دائمًا من بيئة هادئة واطلب من المريض أن يتنفس بشكل طبيعي ما لم يتم توجيهه خلاف ذلك. تذكر أن الاستماع يجب أن يتم بعد الفحص البصري والجس (باستثناء فحص البطن، حيث يتم الاستماع قبل الجس والقرع لتجنب تغيير أصوات الأمعاء).
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    When examining a patient with suspected heart murmur, a nurse would use the bell of the stethoscope to listen for low-pitched sounds. The nurse would listen at all five cardiac auscultation points (aortic, pulmonic, Erb's point, tricuspid, and mitral) while the patient is in different positions (sitting, lying on left side). The nurse would assess the murmur in terms of timing (systolic or diastolic), location, radiation, intensity (graded 1-6), pitch, and quality. This detailed assessment helps identify the type and severity of the heart murmur.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    عند فحص مريض يشتبه في إصابته بلغط القلب، يستخدم الممرض جرس السماعة الطبية للاستماع إلى الأصوات منخفضة النبرة. يستمع الممرض في جميع نقاط الاستماع القلبية الخمس (الأبهرية، الرئوية، نقطة Erb، ثلاثية التاج، وتاجية) بينما يكون المريض في أوضاع مختلفة (جلوس، الاستلقاء على الجانب الأيسر). يقوم الممرض بتقييم اللغط من حيث التوقيت (الانقباضي أو الانبساطي)، والموقع، والإشعاع، والشدة (تقدير 1-6)، والطبقة، والجودة. يساعد هذا التقييم المفصل في تحديد نوع وشدّة لغط القلب.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-exam-question">
+            <h4>📝 Exam Question - سؤال الامتحان</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse is preparing to auscultate heart sounds. Which part of the stethoscope should the nurse use to listen for normal heart sounds?<br><br>
+                    A) Bell<br>
+                    B) Diaphragm<br>
+                    C) Earpieces<br>
+                    D) Tubing<br><br>
+                    <strong>Answer: B) Diaphragm</strong> - The diaphragm of the stethoscope is used to listen to high-pitched sounds such as normal heart sounds. The bell is used for low-pitched sounds like heart murmurs.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    ممرض يستعد للاستماع إلى أصوات القلب. أي جزء من السماعة الطبية يجب على الممرض استخدامه للاستماع إلى أصوات القلب الطبيعية؟<br><br>
+                    أ) الجرس<br>
+                    ب) الغشاء<br>
+                    ج) سماعات الأذن<br>
+                    د) الأنابيب<br><br>
+                    <strong>الإجابة: ب) الغشاء</strong> - يُستخدم غشاء السماعة الطبية للاستماع إلى الأصوات عالية النبرة مثل أصوات القلب الطبيعية. يُستخدم الجرس للأصوات منخفضة النبرة مثل لغط القلب.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(review4);
+    
+    // Review 5: Olfaction in Assessment
+    var review5 = document.createElement('div');
+    review5.className = 'review-slide';
+    review5.innerHTML = `
+        <h3 class="review-title">Olfaction in Assessment - الشم في التقييم</h3>
+        <div class="review-content">
+            <div class="review-english">
+                <span class="highlight highlight-2">Olfaction</span> (sense of smell) is an important assessment tool that can detect abnormalities in body systems. Certain odors can indicate specific health problems: <span class="highlight highlight-1">alcohol odor</span> from the mouth indicates alcohol ingestion; <span class="highlight highlight-1">ammonia odor</span> from urine indicates a urinary tract infection; <span class="highlight highlight-1">bad odor</span> from skin (under arms and beneath breasts) indicates poor hygiene; and <span class="highlight highlight-1">halitosis</span> (bad breath) from the oral cavity indicates poor dental hygiene. Recognizing these odors can provide important clues about the patient's health status.
+            </div>
+            <div class="review-arabic">
+                <span class="highlight highlight-2">الشم</span> (حاسة الشم) هي أداة تقييم مهمة يمكنها الكشف عن التشوهات في أنظمة الجسم. يمكن أن تشير روائح معينة إلى مشاكل صحية محددة: <span class="highlight highlight-1">رائحة الكحول</span> من الفم تشير إلى تناول الكحول؛ و<span class="highlight highlight-1">رائحة الأمونيا</span> من البول تشير إلى عدوى المسالك البولية؛ و<span class="highlight highlight-1">الرائحة الكريهة</span> من الجلد (تحت الإبطين وتحت الثديين) تشير إلى سوء النظافة؛ و<span class="highlight highlight-1">رائحة الفم الكريهة</span> من تجويف الفم تشير إلى سوء نظافة الأسنان. يمكن أن يوفر التعرف على هذه الروائح أدلة مهمة عن الحالة الصحية للمريض.
+            </div>
+        </div>
+        
+        <div class="review-explanation">
+            <h4>👨‍🏫 Professor's Explanation - شرح الأستاذ</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    Olfaction is often overlooked in physical assessment but can provide valuable diagnostic information. The human body produces different odors when metabolic processes are altered or when certain microorganisms are present. For example, the sweet, fruity odor of ketoacidosis in uncontrolled diabetes or the musty odor of liver failure. When assessing odors, it's important to be discreet and respectful. Always consider the context - some odors may be temporary or related to diet, medications, or environmental factors. Document any unusual odors and their potential significance in the patient's record.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    غالبًا ما يتم تجاهل الشم في التقييم الجسدي ولكن يمكن أن يوفر معلومات تشخيصية قيمة. ينتج الجسم البشري روائح مختلفة عندما تتغير العمليات الأيضية أو عندما تكون كائنات دقيقة معينة موجودة. على سبيل المثال، الرائحة الحلوة والفاكهية للحماض الكيتوني في داء السكري غير المنضبط أو الرائحة العفنة لفشل الكبد. عند تقييم الروائح، من المهم أن تكون حذرًا ومحترمًا. فكر دائمًا في السياق - قد تكون بعض الروائح مؤقتة أو مرتبطة بالنظام الغذائي أو الأدوية أو العوامل البيئية. وثق أي روائح غير عادية وأهميتها المحتملة في سجل المريض.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-example">
+            <h4>🏥 Practical Example - مثال عملي</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse assessing a patient with suspected diabetic ketoacidosis would notice a sweet, fruity odor on the patient's breath. This odor is caused by the presence of ketones, which are produced when the body breaks down fat for energy instead of glucose. Recognizing this odor can help confirm the diagnosis and prompt immediate intervention. Similarly, a nurse might detect the musty odor of fetor hepaticus in a patient with liver failure, which is caused by the accumulation of dimethyl sulfide due to the liver's inability to metabolize it properly.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    ممرض يقوم بتقييم مريض يشتبه في إصابته بالحماض الكيتوني السكري سيلاحظ رائحة حلوة وفاكهية في أنفاس المريض. هذه الرائحة ناتجة عن وجود الكيتونات، والتي تنتج عندما يحطم الجسم الدهون للحصول على الطاقة بدلاً من الجلوكوز. يمكن أن يساعد التعرف على هذه الرائحة في تأكيد التشخيص وتحفيز التدخل الفوري. وبالمثل، قد يكتشف الممرض الرائحة العفنة للرائحة الكبدية في مريض يعاني من فشل الكبد، والتي ناتجة عن تراكم كبريتيد ثنائي الميثيل بسبب عدم قدرة الكبد على أيضه بشكل صحيح.
+                </div>
+            </div>
+        </div>
+        
+        <div class="review-exam-question">
+            <h4>📝 Exam Question - سؤال الامتحان</h4>
+            <div class="dual-text-row">
+                <div class="english-side">
+                    A nurse detects a sweet, fruity odor on a patient's breath. This finding is most commonly associated with which condition?<br><br>
+                    A) Renal failure<br>
+                    B) Liver failure<br>
+                    C) Diabetic ketoacidosis<br>
+                    D) Respiratory infection<br><br>
+                    <strong>Answer: C) Diabetic ketoacidosis</strong> - The sweet, fruity odor on the breath is characteristic of diabetic ketoacidosis, caused by the presence of ketones when the body breaks down fat for energy instead of glucose.
+                </div>
+                <div class="arrow-separator"></div>
+                <div class="arabic-side">
+                    يكتشف ممرض رائحة حلوة وفاكهية في أنفاس المريض. ترتبط هذه النتيجة بشكل أكثر شيوعًا بأي حالة؟<br><br>
+                    أ) الفشل الكلوي<br>
+                    ب) الفشل الكبدي<br>
+                    ج) الحماض الكيتوني السكري<br>
+                    د) العدوى التنفسية<br><br>
+                    <strong>الإجابة: ج) الحماض الكيتوني السكري</strong> - الرائحة الحلوة والفاكهية في النفس مميزة للحماض الكيتوني السكري، ناتجة عن وجود الكيتونات عندما يحطم الجسم الدهون للحصول على الطاقة بدلاً من الجلوكوز.
+                </div>
+            </div>
+        </div>
+    `;
+    container.appendChild(review5);
+}
+
+// Initialize all pages when DOM is loaded
+window.addEventListener('DOMContentLoaded', function() {
+    if (localStorage.getItem('darkMode') === 'true') {
+        document.body.classList.add('dark-mode');
+        document.querySelector('.theme-toggle').textContent = '☀️';
+    }
+    
+    updateFlashcard();
+    populateDetailedExplanation();
+    populateComparisons();
+    populateImportantNumbers();
+    populateFinalReview();
+});
+</script>
+</body>
+</html>
